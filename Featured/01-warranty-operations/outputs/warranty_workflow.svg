@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" role="img" aria-labelledby="title desc">
+<title id="title">Warranty spend-to-resolution operating loop</title><desc id="desc">Power BI identifies cost drivers, then teams prioritize them. Jira request intake is followed by approval if required or direct supplier routing. Shipment, return, and result tracking follow. Defective items require cost and payment handling; non-defective cases close. Lessons inform future cost and process reviews. This is a generalized process diagram, not an automated data connection.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,3 L0,6" fill="none" stroke="#746775" stroke-width="1.6"/></marker><style>.h{font:700 27px system-ui,sans-serif;fill:#24262b}.section{font:700 17px system-ui,sans-serif;fill:#70233d}.txt{font:600 17px system-ui,sans-serif;fill:#24262b}.sub{font:400 14px system-ui,sans-serif;fill:#625b64}.small{font:600 13px system-ui,sans-serif;fill:#625b64}.box{fill:white;stroke:#b8a0ac;stroke-width:1.5;rx:12}.action{fill:#f3e8ee;stroke:#70233d;stroke-width:1.6;rx:12}.line{stroke:#746775;stroke-width:2;fill:none;marker-end:url(#arrow)}</style></defs>
+<rect width="1200" height="640" fill="#f7f4f5" rx="18"/>
+<text x="32" y="45" class="h">From analytical visibility to operational resolution</text>
+<text x="32" y="71" class="sub">One case study · generalized representation of the existing workflow · not a live system integration</text>
+<rect x="30" y="100" width="1140" height="125" rx="14" fill="#fff" stroke="#e4dce0"/>
+<text x="50" y="126" class="section">POWER BI · Identify and prioritize</text>
+<rect x="55" y="142" width="300" height="63" class="action"/><text x="205" y="166" text-anchor="middle" class="txt">Identify spend concentrations</text><text x="205" y="187" text-anchor="middle" class="sub">Phase · item · state · cohort</text>
+<path d="M360 174 H431" class="line"/>
+<rect x="440" y="142" width="310" height="63" class="box"/><text x="595" y="166" text-anchor="middle" class="txt">Prioritize investigation</text><text x="595" y="187" text-anchor="middle" class="sub">Validate evidence and ownership</text>
+<path d="M755 174 H825" class="line"/>
+<rect x="835" y="142" width="305" height="63" class="box"/><text x="987" y="166" text-anchor="middle" class="txt">Review with stakeholders</text><text x="987" y="187" text-anchor="middle" class="sub">Translate the analysis into action</text>
+<path d="M987 207 V238 H175 V249" class="line"/><text x="595" y="234" text-anchor="middle" class="small">Stakeholder handoff (not an automated trigger)</text>
+<rect x="30" y="252" width="1140" height="292" rx="14" fill="#fff" stroke="#e4dce0"/>
+<text x="50" y="278" class="section">JIRA · Manage each warranty request</text>
+<rect x="55" y="300" width="205" height="65" class="action"/><text x="158" y="325" text-anchor="middle" class="txt">Request intake</text><text x="158" y="345" text-anchor="middle" class="sub">Triage and ownership</text>
+<path d="M260 332 H292" class="line"/>
+<path d="M370 290 L445 332 L370 374 L295 332 Z" fill="#fff8e5" stroke="#a08339" stroke-width="1.5"/>
+<text x="370" y="329" text-anchor="middle" class="small">Approval</text><text x="370" y="346" text-anchor="middle" class="small">required?</text>
+<path d="M445 332 H480" class="line"/><text x="455" y="322" class="small">Yes</text>
+<rect x="485" y="300" width="192" height="65" class="box"/><text x="581" y="326" text-anchor="middle" class="txt">Approval review</text><text x="581" y="346" text-anchor="middle" class="sub">Approve or cancel</text>
+<path d="M370 374 V396 H735 V365" class="line"/><text x="385" y="390" class="small">No: direct routing</text>
+<path d="M677 332 H702" class="line"/>
+<rect x="708" y="300" width="198" height="65" class="action"/><text x="807" y="326" text-anchor="middle" class="txt">Supplier coordination</text><text x="807" y="346" text-anchor="middle" class="sub">Track shipment / return</text>
+<path d="M906 332 H945" class="line"/>
+<rect x="950" y="300" width="190" height="65" class="box"/><text x="1045" y="326" text-anchor="middle" class="txt">Review result</text><text x="1045" y="346" text-anchor="middle" class="sub">Defective or not</text>
+<path d="M1045 365 V425 H870" class="line"/>
+<rect x="500" y="425" width="390" height="64" class="box"/><text x="695" y="451" class="txt" text-anchor="middle">Cost / payment handling when required</text><text x="695" y="472" class="sub" text-anchor="middle">Otherwise close the case</text>
+<path d="M500 457 H432" class="line"/>
+<rect x="205" y="425" width="220" height="64" class="action"/><text x="315" y="451" class="txt" text-anchor="middle">Ticket closed</text><text x="315" y="472" class="sub" text-anchor="middle">Outcome documented</text>
+<path d="M315 489 V548" class="line"/>
+<rect x="45" y="554" width="1110" height="65" rx="12" fill="#ede3ea" stroke="#70233d" stroke-width="1.2"/>
+<text x="72" y="580" class="section">FEEDBACK AND LEARNING</text><text x="72" y="601" class="sub">Use case outcomes and cost evidence to inform future supplier discussions, process improvements and budgeting.</text>
+</svg>

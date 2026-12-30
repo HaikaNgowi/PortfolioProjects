@@ -1,223 +1,120 @@
 /*
-Cleaning Data in SQL Queries
+Nashville housing | transaction quality audit
+SQL Server 2017+; run in an isolated database containing dbo.NashvilleHousing.
+No source updates, permanent DDL, or deletions. Review duplicates before export.
 */
+SET NOCOUNT ON;
+DROP TABLE IF EXISTS #HousingAudit;
 
-
-Select *
-From PortfolioProject.dbo.NashvilleHousing
-
--- Standardize Date Formatting
-
-Update NashvilleHousing
-SET SaleDate = CONVERT(Date,SaleDate)
-
-Select *
-From PortfolioProject.dbo.NashvilleHousing
-
-Update NashvilleHousing
-SET SaleDateConverted = CONVERT(Date,SaleDate)
-
--- Populate Property Address data
-
-Select *
-From PortfolioProject.dbo.NashvilleHousing
---Where PropertyAddress is null
-order by ParcelID
-
-Select a.ParcelID, a.PropertyAddress, b.ParcelID, b.PropertyAddress, ISNULL(a.PropertyAddress,b.PropertyAddress)
-From PortfolioProject.dbo.NashvilleHousing a
-JOIN PortfolioProject.dbo.NashvilleHousing b
-	on a.ParcelID = b.ParcelID
-	AND a.[UniqueID ] <> b.[UniqueID ]
-Where a.PropertyAddress is null
-
-
-Update a
-SET PropertyAddress = ISNULL(a.PropertyAddress,b.PropertyAddress)
-From PortfolioProject.dbo.NashvilleHousing a
-JOIN PortfolioProject.dbo.NashvilleHousing b
-	on a.ParcelID = b.ParcelID
-	AND a.[UniqueID ] <> b.[UniqueID ]
-Where a.PropertyAddress is null
-
--- Breaking out Address into Individual Columns (Address, City, State)
-
-
-Select PropertyAddress
-From PortfolioProject.dbo.NashvilleHousing
---Where PropertyAddress is null
---order by ParcelID
-
-SELECT
-SUBSTRING(PropertyAddress, 1, CHARINDEX(',', PropertyAddress) -1 ) as Address
-, SUBSTRING(PropertyAddress, CHARINDEX(',', PropertyAddress) + 1 , LEN(PropertyAddress)) as Address
-
-From PortfolioProject.dbo.NashvilleHousing
-
-
-ALTER TABLE NashvilleHousing
-Add PropertySplitAddress Nvarchar(255);
-
-Update NashvilleHousing
-SET PropertySplitAddress = SUBSTRING(PropertyAddress, 1, CHARINDEX(',', PropertyAddress) -1 )
-
-
-ALTER TABLE NashvilleHousing
-Add PropertySplitCity Nvarchar(255);
-
-Update NashvilleHousing
-SET PropertySplitCity = SUBSTRING(PropertyAddress, CHARINDEX(',', PropertyAddress) + 1 , LEN(PropertyAddress))
-
-
-Select *
-From PortfolioProject.dbo.NashvilleHousing
-
-
-Select OwnerAddress
-From PortfolioProject.dbo.NashvilleHousing
-
-Select
-PARSENAME(REPLACE(OwnerAddress, ',', '.') , 3)
-,PARSENAME(REPLACE(OwnerAddress, ',', '.') , 2)
-,PARSENAME(REPLACE(OwnerAddress, ',', '.') , 1)
-From PortfolioProject.dbo.NashvilleHousing
-
-
-ALTER TABLE NashvilleHousing
-Add OwnerSplitAddress Nvarchar(255);
-
-Update NashvilleHousing
-SET OwnerSplitAddress = PARSENAME(REPLACE(OwnerAddress, ',', '.') , 3)
-
-
-ALTER TABLE NashvilleHousing
-Add OwnerSplitCity Nvarchar(255);
-
-Update NashvilleHousing
-SET OwnerSplitCity = PARSENAME(REPLACE(OwnerAddress, ',', '.') , 2)
-
-
-ALTER TABLE NashvilleHousing
-Add OwnerSplitState Nvarchar(255);
-
-Update NashvilleHousing
-SET OwnerSplitState = PARSENAME(REPLACE(OwnerAddress, ',', '.') , 1)
-
-
-Select *
-From PortfolioProject.dbo.NashvilleHousing
-
---------------------------------------------------------------------------------------------------------------------------
-
--- Change Y and N to Yes and No in "Sold as Vacant" field
-
-Select Distinct(SoldAsVacant), Count(SoldAsVacant)
-From PortfolioProject.dbo.NashvilleHousing
-Group by SoldAsVacant
-order by 2
-
-
-Select SoldAsVacant
-, CASE When SoldAsVacant = 'Y' THEN 'Yes'
-	   When SoldAsVacant = 'N' THEN 'No'
-	   ELSE SoldAsVacant
-	   END
-From PortfolioProject.dbo.NashvilleHousing
-
-
-Update NashvilleHousing
-SET SoldAsVacant = CASE When SoldAsVacant = 'Y' THEN 'Yes'
-	   When SoldAsVacant = 'N' THEN 'No'
-	   ELSE SoldAsVacant
-	   END
-
------------------------------------------------------------------------------------------------------------------------------------------------------------
-
--- Remove Duplicates
-
-WITH RowNumCTE AS(
-Select *,
-	ROW_NUMBER() OVER (
-	PARTITION BY ParcelID,
-				 PropertyAddress,
-				 SalePrice,
-				 SaleDate,
-				 LegalReference
-				 ORDER BY
-					UniqueID
-					) row_num
-
-From PortfolioProject.dbo.NashvilleHousing
---order by ParcelID
+-- The import header in the original extract contains a trailing space.
+-- The ID must uniquely identify each source row.
+IF EXISTS (
+    SELECT [UniqueID ] FROM dbo.NashvilleHousing
+    GROUP BY [UniqueID ] HAVING [UniqueID ] IS NULL OR COUNT(*) > 1
 )
-Select *
-From RowNumCTE
-Where row_num > 1
-Order by PropertyAddress
+    THROW 50001, 'UniqueID must be populated and unique before cleaning.', 1;
 
+-- BEGIN AUDIT LOGIC
+;WITH normalized AS (
+    SELECT [UniqueID ] AS transaction_id,
+           NULLIF(TRIM(ParcelID), '') AS parcel_id,
+           NULLIF(TRIM(PropertyAddress), '') AS property_address_raw,
+           NULLIF(TRIM(OwnerAddress), '') AS owner_address_raw,
+           TRY_CONVERT(decimal(19,2), NULLIF(TRIM(CONVERT(nvarchar(100), SalePrice)), '')) AS sale_price,
+           COALESCE(TRY_CONVERT(date, NULLIF(TRIM(CONVERT(nvarchar(100), SaleDate, 23)), ''), 23),
+                    TRY_CONVERT(date, NULLIF(TRIM(CONVERT(nvarchar(100), SaleDate, 23)), ''), 101)) AS sale_date,
+           NULLIF(TRIM(LegalReference), '') AS legal_reference,
+           UPPER(NULLIF(TRIM(SoldAsVacant), '')) AS vacant_raw
+    FROM dbo.NashvilleHousing
+),
+parcel_address AS (
+    SELECT parcel_id,
+           MIN(UPPER(property_address_raw)) AS single_address,
+           COUNT(DISTINCT UPPER(property_address_raw)) AS address_variants
+    FROM normalized
+    WHERE parcel_id IS NOT NULL AND property_address_raw IS NOT NULL
+    GROUP BY parcel_id
+),
+resolved AS (
+    SELECT n.*,
+           COALESCE(n.property_address_raw,
+                    CASE WHEN p.address_variants = 1 THEN p.single_address END) AS property_address,
+           CASE WHEN n.property_address_raw IS NOT NULL THEN 'Observed'
+                WHEN p.address_variants = 1 THEN 'Filled from parcel'
+                WHEN p.address_variants > 1 THEN 'Conflicting parcel addresses'
+                ELSE 'Missing' END AS address_status,
+           CASE WHEN vacant_raw IN ('Y','YES') THEN 'Yes'
+                WHEN vacant_raw IN ('N','NO') THEN 'No'
+                ELSE 'Unknown' END AS sold_as_vacant
+    FROM normalized n
+    LEFT JOIN parcel_address p ON p.parcel_id = n.parcel_id
+),
+positions AS (
+    SELECT r.*,
+           CHARINDEX(',', property_address) AS property_comma,
+           CHARINDEX(',', owner_address_raw) AS owner_first_comma,
+           CHARINDEX(',', owner_address_raw,
+                     CHARINDEX(',', owner_address_raw) + 1) AS owner_second_comma,
+           LEN(property_address) - LEN(REPLACE(property_address, ',', '')) AS property_commas,
+           LEN(owner_address_raw) - LEN(REPLACE(owner_address_raw, ',', '')) AS owner_commas
+    FROM resolved r
+),
+ranked AS (
+    SELECT *,
+           CASE WHEN parcel_id IS NOT NULL AND property_address IS NOT NULL
+                     AND sale_price IS NOT NULL AND sale_date IS NOT NULL
+                     AND legal_reference IS NOT NULL AND address_status <> 'Conflicting parcel addresses'
+                THEN ROW_NUMBER() OVER (
+                    PARTITION BY parcel_id, UPPER(property_address), sale_price,
+                                 sale_date, UPPER(legal_reference)
+                    ORDER BY CASE WHEN address_status = 'Observed' THEN 0 ELSE 1 END,
+                             transaction_id)
+                END AS duplicate_rank
+    FROM positions
+)
+SELECT transaction_id, parcel_id, sale_date, sale_price, legal_reference,
+       property_address, address_status,
+       CASE WHEN property_commas = 1 AND property_comma > 1
+            THEN NULLIF(TRIM(LEFT(property_address, property_comma - 1)), '') END AS property_street,
+       CASE WHEN property_commas = 1 AND property_comma > 1
+            THEN NULLIF(TRIM(SUBSTRING(property_address, property_comma + 1, LEN(property_address))), '') END AS property_city,
+       CASE WHEN owner_commas = 2 AND owner_second_comma > owner_first_comma + 1
+            THEN NULLIF(TRIM(SUBSTRING(owner_address_raw, owner_first_comma + 1,
+                                    owner_second_comma - owner_first_comma - 1)), '') END AS owner_city,
+       CASE WHEN owner_commas = 2 AND owner_second_comma > owner_first_comma + 1
+            THEN NULLIF(TRIM(SUBSTRING(owner_address_raw, owner_second_comma + 1,
+                                    LEN(owner_address_raw))), '') END AS owner_state,
+       sold_as_vacant,
+       duplicate_rank,
+       CASE WHEN duplicate_rank > 1 THEN 'Review duplicate'
+            WHEN duplicate_rank IS NULL THEN 'Review incomplete key'
+            ELSE 'Keep candidate' END AS transaction_status
+INTO #HousingAudit
+FROM ranked;
+-- END AUDIT LOGIC
 
-Select *
-From PortfolioProject.dbo.NashvilleHousing
+-- 1. Reconcile the source and candidate record population before any export.
+SELECT COUNT(*) AS source_rows,
+       SUM(CASE WHEN transaction_status = 'Keep candidate' THEN 1 ELSE 0 END) AS keep_candidates,
+       SUM(CASE WHEN transaction_status = 'Review duplicate' THEN 1 ELSE 0 END) AS duplicate_candidates,
+       SUM(CASE WHEN transaction_status = 'Review incomplete key' THEN 1 ELSE 0 END) AS incomplete_key_rows,
+       SUM(CASE WHEN address_status = 'Filled from parcel' THEN 1 ELSE 0 END) AS filled_addresses,
+       SUM(CASE WHEN address_status = 'Conflicting parcel addresses' THEN 1 ELSE 0 END) AS conflicting_addresses,
+       SUM(CASE WHEN property_city IS NULL THEN 1 ELSE 0 END) AS missing_or_unparsed_city,
+       SUM(CASE WHEN sold_as_vacant = 'Unknown' THEN 1 ELSE 0 END) AS unknown_vacancy
+FROM #HousingAudit;
 
+-- 2. Restrict inspection to records requiring review.
+SELECT transaction_id, parcel_id, sale_date, sale_price, address_status,
+       duplicate_rank, transaction_status
+FROM #HousingAudit
+WHERE transaction_status <> 'Keep candidate' OR property_city IS NULL
+ORDER BY transaction_id;
 
----------------------------------------------------------------------------------------------------------
-
--- Delete Unused Columns
-
-Select *
-From PortfolioProject.dbo.NashvilleHousing
-
-
-ALTER TABLE PortfolioProject.dbo.NashvilleHousing
-DROP COLUMN OwnerAddress, TaxDistrict, PropertyAddress, SaleDate
-
-
------------------------------------------------------------------------------------------------
------------------------------------------------------------------------------------------------
-
---- Importing Data using OPENROWSET and BULK INSERT	
-
---  More advanced and looks cooler, but have to configure server appropriately to do correctly
---  Wanted to provide this in case you wanted to try it
-
-
---sp_configure 'show advanced options', 1;
---RECONFIGURE;
---GO
---sp_configure 'Ad Hoc Distributed Queries', 1;
---RECONFIGURE;
---GO
-
-
---USE PortfolioProject 
-
---GO 
-
---EXEC master.dbo.sp_MSset_oledb_prop N'Microsoft.ACE.OLEDB.12.0', N'AllowInProcess', 1 
-
---GO 
-
---EXEC master.dbo.sp_MSset_oledb_prop N'Microsoft.ACE.OLEDB.12.0', N'DynamicParameters', 1 
-
---GO 
-
-
----- Using BULK INSERT
-
---USE PortfolioProject;
---GO
---BULK INSERT nashvilleHousing FROM 'C:\Temp\SQL Server Management Studio\Nashville Housing Data for Data Cleaning Project.csv'
---   WITH (
---      FIELDTERMINATOR = ',',
---      ROWTERMINATOR = '\n'
---);
---GO
-
-
----- Using OPENROWSET
---USE PortfolioProject;
---GO
---SELECT * INTO nashvilleHousing
---FROM OPENROWSET('Microsoft.ACE.OLEDB.12.0',
---    'Excel 12.0; Database=C:\Users\alexf\OneDrive\Documents\SQL Server Management Studio\Nashville Housing Data for Data Cleaning Project.csv', [Sheet1$]);
---GO
+-- 3. Candidate output; no source data changed. Incomplete keys are retained
+-- separately in audit, and suspected duplicates are NOT deleted.
+SELECT transaction_id, parcel_id, sale_date, sale_price, property_city,
+       owner_city, owner_state, sold_as_vacant
+FROM #HousingAudit
+WHERE transaction_status = 'Keep candidate'
+ORDER BY transaction_id;

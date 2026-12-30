@@ -2,7 +2,7 @@
 
 I connect commercial, operational and financial insights to strategic planning. My work combines analytical depth, process design and business judgment to align priorities and support informed decisions.
 
-## Featured work
+## Current Case Studies
 
 | Project | Business decision | Technical evidence |
 |---|---|---|
@@ -15,15 +15,15 @@ I connect commercial, operational and financial insights to strategic planning. 
 
 Each project explains the decision context, implementation, results and limitations. Fictional commercial records are used where employer data is not appropriate for publication; historical benchmarks are identified separately.
 
-## Additional projects
+## Additional Analyses
 
 Earlier work provides supporting evidence of data preparation, exploratory analysis and predictive modeling across industries.
 
 - [Healthcare readmission analytics](Projects/Healthcare-Project/)
-- [US accidents exploratory analysis](Projects/US_Accidents_Analysis_%28EDA%29/us-accidents-analysis.ipynb)
-- [Cyclistic bikeshare analysis](Projects/CyclisticBikeShare/CyclisticBikeShare.pdf)
-- [Nashville housing data cleaning](Projects/Nashville_Housing_Analysis/Housing_Data_Cleaning.sql)
-- [COVID-19 exploration](Projects/COVID-19/Coronavirus_Pandemic_Analysis.sql)
+- [US accidents exploratory analysis](Projects/US_Accidents_Analysis_%28EDA%29/)
+- [Cyclistic bikeshare analysis](Projects/CyclisticBikeShare/)
+- [Nashville housing data cleaning](Projects/Nashville_Housing_Analysis/)
+- [COVID-19 exploration](Projects/COVID-19/)
 
 ## Reproducing the technical work
 

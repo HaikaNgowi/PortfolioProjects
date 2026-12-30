@@ -1,0 +1,8 @@
+{
+  "input_rows": 3489748,
+  "invalid_or_outside_period": 10938,
+  "exact_duplicates": 0,
+  "conflicting_id_rows": 0,
+  "eligible_rides": 3478810,
+  "missing_start_station": 122126
+}

@@ -1,0 +1,30 @@
+{
+  "homes": 3223,
+  "claims": 3407,
+  "markets": 20,
+  "states": 10,
+  "total_spend": 3434349.07,
+  "2025_cohort_spend": 1877187.24,
+  "avg_spend_per_home": 1065.575262178095,
+  "material_share": 0.4921933517957742,
+  "labor_share": 0.5078066482042258,
+  "top_phases": [
+    {
+      "phase": "HVAC",
+      "spend": 847485.53
+    },
+    {
+      "phase": "Plumbing",
+      "spend": 667519.19
+    },
+    {
+      "phase": "Exterior finish",
+      "spend": 433315.38
+    }
+  ],
+  "top3_phase_share": 0.5673040393648745,
+  "top_item": "Air handler",
+  "top_item_spend": 369119.59,
+  "top10_item_share": 0.6196888570793999,
+  "checks_passed": 11
+}

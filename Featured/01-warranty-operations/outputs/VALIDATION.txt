@@ -1,0 +1,11 @@
+PASS: unique homes
+PASS: unique claims
+PASS: every claim matches one home
+PASS: cost components reconcile
+PASS: all claims within 90 days
+PASS: monthly spend reconciles
+PASS: phase spend reconciles
+PASS: item spend reconciles
+PASS: state spend reconciles
+PASS: all homes retained in denominator
+PASS: components reconcile to total
