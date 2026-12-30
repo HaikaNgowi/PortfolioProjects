@@ -23,6 +23,11 @@ class TripValidation(unittest.TestCase):
             self.assertEqual(summary.loc["member", "median_minutes"], 30)
             self.assertEqual(summary.rides.sum(), 2)
             self.assertTrue((Path(directory)/"rider_patterns.png").exists())
+            self.assertTrue((Path(directory)/"weekly_rider_bike_mix.png").exists())
+            weekly = pd.read_csv(Path(directory)/"weekly_bike_type_rider.csv")
+            self.assertEqual(weekly.rides.sum(), 2)
+            self.assertAlmostEqual(weekly.total_minutes.sum(), 40)
+            self.assertEqual(set(weekly.bike_type), {"classic_bike", "electric_bike"})
 
 if __name__ == "__main__":
     unittest.main()

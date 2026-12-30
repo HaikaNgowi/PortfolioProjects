@@ -1,0 +1,44 @@
+{
+  "Logistic regression": {
+    "prevalence": 0.11190788809211191,
+    "roc_auc": 0.6289728563416666,
+    "average_precision": 0.19406659641860702,
+    "precision_at_0_5": 0.16628736155363374,
+    "recall_at_0_5": 0.49458483754512633,
+    "balanced_accuracy_at_0_5": 0.591060188589463,
+    "confusion_matrix": {
+      "tn": 12091,
+      "fp": 5495,
+      "fn": 1120,
+      "tp": 1096
+    }
+  },
+  "Random forest": {
+    "prevalence": 0.11190788809211191,
+    "roc_auc": 0.6315435265827223,
+    "average_precision": 0.19226676389410258,
+    "precision_at_0_5": 0.16394647845905014,
+    "recall_at_0_5": 0.503158844765343,
+    "balanced_accuracy_at_0_5": 0.5899167361549904,
+    "confusion_matrix": {
+      "tn": 11900,
+      "fp": 5686,
+      "fn": 1101,
+      "tp": 1115
+    }
+  },
+  "Gradient boosting": {
+    "prevalence": 0.11190788809211191,
+    "roc_auc": 0.6326236363557983,
+    "average_precision": 0.19726250331349704,
+    "precision_at_0_5": 0.1663399185643191,
+    "recall_at_0_5": 0.49774368231046934,
+    "balanced_accuracy_at_0_5": 0.5917013646398247,
+    "confusion_matrix": {
+      "tn": 12058,
+      "fp": 5528,
+      "fn": 1113,
+      "tp": 1103
+    }
+  }
+}

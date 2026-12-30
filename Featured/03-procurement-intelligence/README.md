@@ -42,3 +42,11 @@ The Power BI report is shown in screenshots. The editable `.pbix` is not bundled
 
 ## Final Power BI implementation
 [Power BI implementation](powerbi/README.md) · [DAX expressions](powerbi/business_dax.dax) · [Report visual bindings](powerbi/visual_bindings.md). Documented from the final editable report, with local source paths removed.
+
+## Full SQL, report expressions and query walkthrough
+
+The four SQL files contain the complete implementation rather than dashboard-only examples:
+- [Source schema](01_schema.sql), [analytical views](02_analytics.sql), [indexes](03_indexes.sql), [decision queries](04_portfolio_queries.sql).
+- [Data generation](generate.py), [validation code](verify.py) and [query-plan comparison](query_plan.py).
+- [Query and business-grain walkthrough](IMPLEMENTATION.md), [data dictionary](DATA_DICTIONARY.md) and [data package](docs/DATA_PACKAGE.md).
+- [All native Power Query imports](powerbi/power_query/), [DAX expressions](powerbi/business_dax.dax), and [exact visual bindings](powerbi/visual_bindings.md) from the final model.

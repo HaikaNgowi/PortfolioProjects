@@ -45,3 +45,33 @@ Explore the same workflow interactively in `healthcare_readmission.ipynb` (requi
 ## Limitations
 
 Patient-grouped testing avoids patient overlap but does not establish temporal or external hospital validity. The historical data reflects recorded readmission outcomes, not every possible return to care. Results are associational, not causal. No calibration, prospective validation, fairness audit or clinical deployment is claimed. The model is a portfolio demonstration and should not be used to make patient decisions.
+
+## Extended analysis and model comparison
+
+The original notebook also explored age groups, number of medications, broad ICD-9 diagnosis categories, random forest, gradient boosting and feature importance. Those analytical sections are restored in [the notebook](healthcare_readmission.ipynb) and [detailed_analysis.py](detailed_analysis.py), without restoring the original label leakage or row-level split.
+
+```bash
+python detailed_analysis.py
+# or: python detailed_analysis.py --data /path/to/official.zip
+python -m unittest -v
+```
+
+The descriptive visuals use rates alongside encounter counts for age, medications and each diagnosis position (1–3). The most common diagnosis groups are shown, and groups with fewer than 50 encounters are omitted from published aggregates. Rates are descriptive, not treatment effects.
+
+![Age, medications, primary and secondary diagnosis](images/cohort_patterns.png)
+![Third diagnosis](images/third_diagnosis.png)
+
+On the same patient-grouped holdout, three fixed model families produce the following results:
+
+| Fixed model | ROC AUC | Average precision | Precision @0.50 | Recall @0.50 |
+|---|---:|---:|---:|---:|
+| Logistic regression | 0.629 | 0.194 | 0.166 | 0.495 |
+| Random forest | 0.632 | 0.192 | 0.164 | 0.503 |
+| Gradient boosting | 0.633 | 0.197 | 0.166 | 0.498 |
+
+All three have similarly modest performance. The holdout was not used for model or threshold tuning. Random forest permutation importance measures changes in held-out average precision after shuffling original columns; it is a descriptive model diagnostic, not causal evidence or a model-selection step.
+
+![Model comparison](images/model_comparison.png)
+![Permutation importance for random forest](images/feature_importance.png)
+
+The [aggregate model metrics](images/model_comparison.json), [cohort tables](images/cohort_patterns.json), and [feature importance results](images/feature_importance.json) are reproducible from the UCI source without including encounter-level records.

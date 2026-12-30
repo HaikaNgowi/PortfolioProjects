@@ -46,6 +46,8 @@ def clean(raw):
     data["month"] = data.started_at.dt.strftime("%Y-%m")
     data["weekday"] = data.started_at.dt.day_name()
     data["hour"] = data.started_at.dt.hour
+    data["week"] = data.started_at.dt.to_period("W-SUN").dt.start_time
+    data["bike_type"] = data.rideable_type.fillna("Unknown").str.strip().replace("", "Unknown")
     audit["eligible_rides"] = len(data)
     audit["missing_start_station"] = int(data.start_station_name.fillna("").str.strip().eq("").sum())
     assert audit["input_rows"] == sum(audit[k] for k in ("invalid_or_outside_period", "exact_duplicates", "conflicting_id_rows", "eligible_rides"))
@@ -85,6 +87,33 @@ def summarize(data, output):
     fig.suptitle("Bike-share rider patterns | April 2020–March 2021", fontsize=16, fontweight="bold")
     fig.tight_layout()
     fig.savefig(output / "rider_patterns.png", dpi=150, bbox_inches="tight")
+    plt.close(fig)
+    # Recovered weekly, rideable-type and duration segmentation from the original R analysis.
+    weekly = data.groupby(["week", "member_casual", "bike_type"], observed=True).duration_min.agg(
+        rides="size", total_minutes="sum", mean_minutes="mean", median_minutes="median",
+        min_minutes="min", max_minutes="max").reset_index()
+    weekly.to_csv(output / "weekly_bike_type_rider.csv", index=False)
+    assert weekly.rides.sum() == len(data)
+    assert abs(weekly.total_minutes.sum() - data.duration_min.sum()) < .1
+    bike_counts = weekly.pivot_table(index="week", columns="bike_type", values="rides", aggfunc="sum", fill_value=0)
+    bike_minutes = weekly.pivot_table(index="week", columns="bike_type", values="total_minutes", aggfunc="sum", fill_value=0)
+    rider_counts = weekly.pivot_table(index="week", columns="member_casual", values="rides", aggfunc="sum", fill_value=0)
+    daily = data.groupby(data.started_at.dt.normalize()).size().reindex(
+        pd.date_range("2020-04-01","2021-03-31"),fill_value=0)
+    rolling = daily.rolling(28,min_periods=28).mean()
+    fig, axes = plt.subplots(2,2,figsize=(14,8),layout="constrained")
+    axes[0,0].plot(daily.index,daily,color="#B88F9F",alpha=.6,label="Daily")
+    axes[0,0].plot(rolling.index,rolling,color="#70233D",label="28-day mean")
+    axes[0,0].set(title="Daily ride volume and 28-day moving average",ylabel="Rides per day");axes[0,0].legend(frameon=False)
+    for ax,table,title,ylabel in [(axes[0,1],bike_counts,"Weekly rides by bike type","Rides"),
+                              (axes[1,0],rider_counts,"Weekly rides by rider type","Rides"),
+                              (axes[1,1],bike_minutes,"Weekly duration by bike type","Total minutes")]:
+        for c in table.columns:
+            ax.plot(table.index,table[c],label=c)
+        ax.set(title=title,ylabel=ylabel);ax.legend(frameon=False)
+        ax.grid(alpha=.15)
+    fig.suptitle("Weekly volume, equipment mix and ride duration",fontsize=16,fontweight="bold")
+    fig.savefig(output / "weekly_rider_bike_mix.png",dpi=150)
     plt.close(fig)
     return summary
 

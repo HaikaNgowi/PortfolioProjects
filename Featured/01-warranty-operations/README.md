@@ -31,3 +31,9 @@ The analytical review informs prioritization; Jira supports the individual reque
 The CSVs in `data/` contain independently generated fictional data. The dashboard is rendered from them by `build_warranty_demo.py`; run `python -m pip install -r requirements.txt` and then `python build_warranty_demo.py`. Eleven reconciliation and integrity checks pass; see [validation](outputs/VALIDATION.txt) and [metrics](outputs/metrics.json). The chart uses public U.S. Census Bureau cartographic state boundaries ([source](https://www.census.gov/geographies/mapping-files/2024/geo/carto-boundary-file.html), 2024 national 1:20,000,000, cb_2024_us_state_20m.zip). Geography is illustrative, not a representation of company markets.
 
 **Tools in the established work:** Jira, Power BI, Excel, data modeling and process design. **Tools in this privacy-safe illustration:** Python, CSV and chart rendering. No proprietary files, credentials, actual costs or company names are included.
+
+## Full analytical implementation
+
+- [Read the complete data-generation, reconciliation and dashboard code](build_warranty_demo.py), including the geographic and Pareto chart construction.
+- [Data and metric definitions](IMPLEMENTATION.md) explain the settlement-cohort grain, denominator, aggregation and chart calculations.
+- [Monthly cohort summary](outputs/monthly_cohort_summary.csv), [phase summary](outputs/phase_summary.csv) and [state summary](outputs/state_summary.csv) are the intermediate results behind the dashboard.

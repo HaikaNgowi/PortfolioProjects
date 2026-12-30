@@ -21,3 +21,11 @@ Open the included SQLite database in a SQLite client and run the decision querie
 
 ## Final Power BI implementation
 [Power BI implementation](powerbi/README.md) · [DAX expressions](powerbi/business_dax.dax) · [Report visual bindings](powerbi/visual_bindings.md). Documented from the final editable report, with local source paths removed.
+
+## Full implementation and reproducibility
+
+- [Source table definitions](data_and_model/schema.sql) and [complete reporting SQL](data_and_model/reporting.sql) implement the planned, started and settled fact grains.
+- [Supplier awards, contract prices and regional RFQ SQL](data_and_model/pricing.sql) retain the complete effective-date and quote-selection decisions; [example decision queries](data_and_model/example_queries.sql) trace the results.
+- Regenerate the fictional dataset with [generate_and_validate.py](data_and_model/generate_and_validate.py), then add pricing with [add_and_validate_pricing.py](data_and_model/add_and_validate_pricing.py), in a scratch copy as directed in the setup guide.
+- [Implementation and metric walkthrough](IMPLEMENTATION.md); [report checks](data_and_model/REPORT_CHECKS.txt); [RFQ checks](data_and_model/PRICE_REPORT_CHECKS.txt).
+- [Full Power Query imports](powerbi/power_query/), [DAX](powerbi/business_dax.dax), and [visual bindings](powerbi/visual_bindings.md) document the final reporting layer.

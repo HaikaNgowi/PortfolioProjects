@@ -59,10 +59,34 @@ assert rows[2]["transaction_status"]=="Keep candidate"
 assert rows[2]["property_city"]=="Demo City"
 assert rows[2]["owner_state"]=="TN"
 assert rows[5]["address_status"]=="Conflicting parcel addresses"
-assert rows[5]["property_address"] is None
+assert rows[5]["property_address"] is None and rows[5]["parcel_address_variants"]==2 and rows[3]["parcel_address_variants"]==2
 assert rows[5]["sold_as_vacant"]=="Unknown"
 assert rows[6]["property_city"] is None and rows[6]["owner_state"] is None
 assert rows[6]["duplicate_rank"] is None
 assert rows[7]["sale_price"] is None and rows[7]["duplicate_rank"] is None
 assert sum(r["transaction_status"]=="Keep candidate" for r in rows.values())==3
-print("PASS: 12 fixture assertions; SQL Server execution not tested.")
+print("PASS: 13 fixture assertions; SQL Server execution not tested.")
+
+# Check the restored QA result sets against the audit rows, not hand-built results.
+db.execute("CREATE TABLE HousingAudit AS " + query)
+def result(name):
+    sql_section=sql.split(f"-- BEGIN {name} LOGIC")[1].split(f"-- END {name} LOGIC")[0]
+    return list(db.execute(sql_section.replace("#HousingAudit","HousingAudit")))
+
+assert rows[2]["owner_street"]=="Test Road"
+assert rows[2]["sale_date_raw"]=="01/01/2025" and rows[2]["sale_date"]=="2025-01-01"
+assert rows[6]["date_status"]=="Invalid"
+assert rows[7]["price_status"]=="Missing"
+assert rows[1]["duplicate_group_size"]==rows[2]["duplicate_group_size"]==2
+
+conversion={(r["date_status"],r["price_status"]):r["records"] for r in result("CONVERSION")}
+assert conversion=={("Parsed","Parsed"):5,("Invalid","Parsed"):1,("Parsed","Missing"):1}
+address={r["address_status"]:r for r in result("ADDRESS")}
+assert address["Filled from parcel"]["missing_before"]==1 and address["Filled from parcel"]["missing_after"]==0
+assert address["Conflicting parcel addresses"]["missing_before"]==1 and address["Conflicting parcel addresses"]["missing_after"]==1
+assert address["Observed"]["owner_parse_exceptions"]==1
+vacancy={(r["vacant_raw"],r["sold_as_vacant"]):r["records"] for r in result("VACANCY")}
+assert vacancy[("Y","Yes")]==vacancy[("YES","Yes")]==1 and vacancy[("N","No")]==3
+duplicates=result("DUPLICATE")
+assert [(r["transaction_id"],r["duplicate_rank"]) for r in duplicates]==[(2,1),(1,2)]
+print("PASS: 11 additional detail assertions (24 total).")

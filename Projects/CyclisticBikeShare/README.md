@@ -34,3 +34,21 @@ The script validates dates and IDs, removes duplicate selected records and exclu
 ## Limits
 
 The unit is a trip, not an identifiable person. Station results exclude the 122,126 eligible rides without a start station name, but those rides are included in non-station results. Durations use the supplied local timestamps; no timezone correction or upper duration exclusion is imposed. Mean durations are sensitive to outliers, so medians are reported alongside means. The period overlaps pandemic-era travel changes and cannot establish present-day patterns or individual membership conversion. This independent educational analysis is not affiliated with or endorsed by the data provider.
+
+## Original R analysis: restored source
+
+The original PDF contains weekly trip volume, hourly counts, equipment mix, weekly minutes by bike type, rider segmentation, and a purported 28-day moving average. The portable [R source](analysis.R) restores the analyses with the original study dates, using relative input/output locations instead of personal Mac paths. It also corrects the moving-average calculation (a rolling average of actual daily trip counts) and preserves valid trips without a station name for non-station metrics.
+
+To recreate the original analytical approach in R, install the packages listed at the top of the script and run:
+
+```bash
+Rscript analysis.R data r_outputs
+```
+
+The refreshed [Python pipeline](analysis.py) now also produces a weekly member × bike-type table with trip count, total minutes, mean, median, minimum and maximum duration. Its reconciliations check that every eligible ride and its duration are represented in the weekly aggregates. A second visual displays daily counts and their true 28-day moving average, weekly rider and bike-type volumes, and weekly duration by bike type.
+
+The R source is an independently readable reconstruction from the original PDF; R was not available in the verification environment, so the R script has not been executed here. The Python counterpart is the execution-verified workflow. Raw monthly trip records are not included.
+
+The extended Python analysis was rerun on all twelve official archives and exactly reproduces the prior quality audit and first visual. Weekly totals reconcile to 3,478,810 eligible trips. The [weekly aggregate table](figures/weekly_bike_type_rider.csv) and visual below are generated from that verified run.
+
+![Daily moving average, weekly rider and equipment mix, weekly duration](figures/weekly_rider_bike_mix.png)

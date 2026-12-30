@@ -1,0 +1,414 @@
+{
+  "age": [
+    {
+      "age": "[0-10)",
+      "encounters": 160,
+      "readmitted": 3,
+      "rate": 0.01875
+    },
+    {
+      "age": "[10-20)",
+      "encounters": 690,
+      "readmitted": 40,
+      "rate": 0.057971014492753624
+    },
+    {
+      "age": "[20-30)",
+      "encounters": 1649,
+      "readmitted": 236,
+      "rate": 0.14311704063068525
+    },
+    {
+      "age": "[30-40)",
+      "encounters": 3764,
+      "readmitted": 424,
+      "rate": 0.1126461211477152
+    },
+    {
+      "age": "[40-50)",
+      "encounters": 9607,
+      "readmitted": 1024,
+      "rate": 0.10658894556052878
+    },
+    {
+      "age": "[50-60)",
+      "encounters": 17060,
+      "readmitted": 1667,
+      "rate": 0.09771395076201642
+    },
+    {
+      "age": "[60-70)",
+      "encounters": 22059,
+      "readmitted": 2493,
+      "rate": 0.11301509587923296
+    },
+    {
+      "age": "[70-80)",
+      "encounters": 25331,
+      "readmitted": 3054,
+      "rate": 0.12056373613359125
+    },
+    {
+      "age": "[80-90)",
+      "encounters": 16434,
+      "readmitted": 2065,
+      "rate": 0.12565413167822806
+    },
+    {
+      "age": "[90-100)",
+      "encounters": 2589,
+      "readmitted": 308,
+      "rate": 0.11896485129393589
+    }
+  ],
+  "medication_band": [
+    {
+      "medication_band": "0\u20139",
+      "encounters": 20067,
+      "readmitted": 1803,
+      "rate": 0.08984900583046793
+    },
+    {
+      "medication_band": "10\u201319",
+      "encounters": 52583,
+      "readmitted": 5986,
+      "rate": 0.11383907346480802
+    },
+    {
+      "medication_band": "20\u201329",
+      "encounters": 20868,
+      "readmitted": 2776,
+      "rate": 0.13302664366494155
+    },
+    {
+      "medication_band": "30+",
+      "encounters": 5825,
+      "readmitted": 749,
+      "rate": 0.12858369098712447
+    }
+  ],
+  "diag_1_group": [
+    {
+      "diag_1_group": "Blood disorders",
+      "encounters": 1092,
+      "readmitted": 148,
+      "rate": 0.13553113553113552
+    },
+    {
+      "diag_1_group": "Circulatory",
+      "encounters": 29585,
+      "readmitted": 3459,
+      "rate": 0.11691735676863275
+    },
+    {
+      "diag_1_group": "Congenital",
+      "encounters": 50,
+      "readmitted": 4,
+      "rate": 0.08
+    },
+    {
+      "diag_1_group": "Digestive",
+      "encounters": 9072,
+      "readmitted": 961,
+      "rate": 0.10593033509700177
+    },
+    {
+      "diag_1_group": "Endocrine / metabolic",
+      "encounters": 11304,
+      "readmitted": 1461,
+      "rate": 0.12924628450106157
+    },
+    {
+      "diag_1_group": "Genitourinary",
+      "encounters": 4963,
+      "readmitted": 546,
+      "rate": 0.11001410437235543
+    },
+    {
+      "diag_1_group": "Infectious",
+      "encounters": 2553,
+      "readmitted": 315,
+      "rate": 0.12338425381903642
+    },
+    {
+      "diag_1_group": "Injury / poisoning",
+      "encounters": 6853,
+      "readmitted": 850,
+      "rate": 0.12403327010068584
+    },
+    {
+      "diag_1_group": "Mental disorders",
+      "encounters": 2256,
+      "readmitted": 276,
+      "rate": 0.12234042553191489
+    },
+    {
+      "diag_1_group": "Musculoskeletal",
+      "encounters": 4935,
+      "readmitted": 471,
+      "rate": 0.09544072948328268
+    },
+    {
+      "diag_1_group": "Neoplasms",
+      "encounters": 3131,
+      "readmitted": 341,
+      "rate": 0.10891089108910891
+    },
+    {
+      "diag_1_group": "Nervous / sensory",
+      "encounters": 1181,
+      "readmitted": 125,
+      "rate": 0.10584250635055038
+    },
+    {
+      "diag_1_group": "Pregnancy / childbirth",
+      "encounters": 687,
+      "readmitted": 42,
+      "rate": 0.0611353711790393
+    },
+    {
+      "diag_1_group": "Respiratory",
+      "encounters": 9919,
+      "readmitted": 1112,
+      "rate": 0.1121080754108277
+    },
+    {
+      "diag_1_group": "Skin",
+      "encounters": 2508,
+      "readmitted": 250,
+      "rate": 0.09968102073365231
+    },
+    {
+      "diag_1_group": "Supplemental / external",
+      "encounters": 1633,
+      "readmitted": 265,
+      "rate": 0.16227801592161667
+    },
+    {
+      "diag_1_group": "Symptoms / signs",
+      "encounters": 7601,
+      "readmitted": 683,
+      "rate": 0.08985659781607683
+    }
+  ],
+  "diag_2_group": [
+    {
+      "diag_2_group": "Blood disorders",
+      "encounters": 2872,
+      "readmitted": 281,
+      "rate": 0.09784122562674094
+    },
+    {
+      "diag_2_group": "Circulatory",
+      "encounters": 30687,
+      "readmitted": 3448,
+      "rate": 0.11236028285593248
+    },
+    {
+      "diag_2_group": "Congenital",
+      "encounters": 106,
+      "readmitted": 9,
+      "rate": 0.08490566037735849
+    },
+    {
+      "diag_2_group": "Digestive",
+      "encounters": 3882,
+      "readmitted": 456,
+      "rate": 0.11746522411128284
+    },
+    {
+      "diag_2_group": "Endocrine / metabolic",
+      "encounters": 20747,
+      "readmitted": 2271,
+      "rate": 0.1094616089073119
+    },
+    {
+      "diag_2_group": "Genitourinary",
+      "encounters": 7760,
+      "readmitted": 940,
+      "rate": 0.1211340206185567
+    },
+    {
+      "diag_2_group": "Infectious",
+      "encounters": 1857,
+      "readmitted": 232,
+      "rate": 0.12493268712977922
+    },
+    {
+      "diag_2_group": "Injury / poisoning",
+      "encounters": 2385,
+      "readmitted": 278,
+      "rate": 0.11656184486373165
+    },
+    {
+      "diag_2_group": "Mental disorders",
+      "encounters": 2643,
+      "readmitted": 289,
+      "rate": 0.1093454407869845
+    },
+    {
+      "diag_2_group": "Musculoskeletal",
+      "encounters": 1761,
+      "readmitted": 177,
+      "rate": 0.10051107325383304
+    },
+    {
+      "diag_2_group": "Neoplasms",
+      "encounters": 2326,
+      "readmitted": 377,
+      "rate": 0.16208082545141875
+    },
+    {
+      "diag_2_group": "Nervous / sensory",
+      "encounters": 1237,
+      "readmitted": 160,
+      "rate": 0.1293451899757478
+    },
+    {
+      "diag_2_group": "Pregnancy / childbirth",
+      "encounters": 415,
+      "readmitted": 17,
+      "rate": 0.04096385542168675
+    },
+    {
+      "diag_2_group": "Respiratory",
+      "encounters": 9749,
+      "readmitted": 1093,
+      "rate": 0.11211406298081855
+    },
+    {
+      "diag_2_group": "Skin",
+      "encounters": 3538,
+      "readmitted": 489,
+      "rate": 0.1382136800452233
+    },
+    {
+      "diag_2_group": "Supplemental / external",
+      "encounters": 2514,
+      "readmitted": 281,
+      "rate": 0.11177406523468576
+    },
+    {
+      "diag_2_group": "Symptoms / signs",
+      "encounters": 4508,
+      "readmitted": 487,
+      "rate": 0.1080301685891748
+    },
+    {
+      "diag_2_group": "Unknown",
+      "encounters": 356,
+      "readmitted": 29,
+      "rate": 0.08146067415730338
+    }
+  ],
+  "diag_3_group": [
+    {
+      "diag_3_group": "Blood disorders",
+      "encounters": 2447,
+      "readmitted": 285,
+      "rate": 0.11646914589293011
+    },
+    {
+      "diag_3_group": "Circulatory",
+      "encounters": 29245,
+      "readmitted": 3194,
+      "rate": 0.10921525047016584
+    },
+    {
+      "diag_3_group": "Congenital",
+      "encounters": 94,
+      "readmitted": 9,
+      "rate": 0.09574468085106383
+    },
+    {
+      "diag_3_group": "Digestive",
+      "encounters": 3507,
+      "readmitted": 437,
+      "rate": 0.12460792700313658
+    },
+    {
+      "diag_3_group": "Endocrine / metabolic",
+      "encounters": 25869,
+      "readmitted": 2743,
+      "rate": 0.10603424948780393
+    },
+    {
+      "diag_3_group": "Genitourinary",
+      "encounters": 6083,
+      "readmitted": 857,
+      "rate": 0.14088443202367254
+    },
+    {
+      "diag_3_group": "Infectious",
+      "encounters": 1814,
+      "readmitted": 208,
+      "rate": 0.11466372657111357
+    },
+    {
+      "diag_3_group": "Injury / poisoning",
+      "encounters": 1898,
+      "readmitted": 225,
+      "rate": 0.11854583772391991
+    },
+    {
+      "diag_3_group": "Mental disorders",
+      "encounters": 3104,
+      "readmitted": 357,
+      "rate": 0.11501288659793814
+    },
+    {
+      "diag_3_group": "Musculoskeletal",
+      "encounters": 1898,
+      "readmitted": 204,
+      "rate": 0.10748155953635406
+    },
+    {
+      "diag_3_group": "Neoplasms",
+      "encounters": 1662,
+      "readmitted": 257,
+      "rate": 0.154632972322503
+    },
+    {
+      "diag_3_group": "Nervous / sensory",
+      "encounters": 1711,
+      "readmitted": 210,
+      "rate": 0.12273524254821741
+    },
+    {
+      "diag_3_group": "Pregnancy / childbirth",
+      "encounters": 309,
+      "readmitted": 11,
+      "rate": 0.03559870550161812
+    },
+    {
+      "diag_3_group": "Respiratory",
+      "encounters": 6425,
+      "readmitted": 821,
+      "rate": 0.12778210116731517
+    },
+    {
+      "diag_3_group": "Skin",
+      "encounters": 2427,
+      "readmitted": 338,
+      "rate": 0.13926658426040378
+    },
+    {
+      "diag_3_group": "Supplemental / external",
+      "encounters": 5019,
+      "readmitted": 516,
+      "rate": 0.10280932456664674
+    },
+    {
+      "diag_3_group": "Symptoms / signs",
+      "encounters": 4412,
+      "readmitted": 551,
+      "rate": 0.12488667271078875
+    },
+    {
+      "diag_3_group": "Unknown",
+      "encounters": 1419,
+      "readmitted": 91,
+      "rate": 0.06412966878083157
+    }
+  ]
+}

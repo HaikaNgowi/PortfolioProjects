@@ -18,3 +18,22 @@ The source extract was not included in this repository and its exact edition and
 
 ### Validation
 Run `python validate_fixture.py` (standard library only). It checks the audit CTE through a SQLite compatibility adapter using seven fictional transactions, including unique/conflicting parcel addresses, malformed address fields, missing prices, invalid dates and deterministic duplicate selection. This is a logic check, not SQL Server execution or verification against the historical extract.
+
+### Detailed result sets
+
+The script preserves the substantive original cleaning steps as explicit, reviewable outputs:
+
+| Step | Result | What to inspect |
+|---|---|---|
+| 1 | Reconciliation | Source vs candidate, duplicate, incomplete-key counts and quality exceptions |
+| 2 | Date and price conversion | Missing vs invalid vs parsed fields; original text alongside converted values for exceptions |
+| 3 | Parcel address recovery and splitting | Missing-before vs missing-after counts per resolution status; both property street/city and owner street/city/state; malformed or unresolved addresses |
+| 4 | Vacancy standardization | Source code to canonical status frequency table, including unknowns |
+| 5 | Duplicate groups | Every member of a suspected group, the deterministic rank and group size; separate incomplete-key review |
+| 6 | Analytical projection | Explicit cleaned fields in place of dropping source columns |
+
+The detailed result sets are session-local diagnostic outputs. They are not portfolio datasets. Avoid publishing address-level exception rows or source identifiers.
+
+For a fresh SQL Server import, use the SQL Server Management Studio flat-file import wizard or another approved import method in an isolated database. Confirm the column headers, data types and row count before running the script. There is no need to enable distributed queries or change server-wide security settings.
+
+The restored detail checks add 11 assertions to the initial 13, covering actual conversion, parcel-address, vacancy and duplicate-group result sets.
