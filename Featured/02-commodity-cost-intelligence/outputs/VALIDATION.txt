@@ -1,0 +1,13 @@
+test_bridge (__main__.Tests.test_bridge) ... ok
+test_effective_date (__main__.Tests.test_effective_date) ... ok
+test_estimates (__main__.Tests.test_estimates) ... ok
+test_fixed_index (__main__.Tests.test_fixed_index) ... ok
+test_input (__main__.Tests.test_input) ... ok
+test_matching (__main__.Tests.test_matching) ... ok
+test_quote (__main__.Tests.test_quote) ... ok
+test_source_prices (__main__.Tests.test_source_prices) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.212s
+
+OK

@@ -1,0 +1,1 @@
+PASS: latest choice per lot/area; report cutoff; all sold lots represented; expected seven areas per eligible lot; unique lot/type flags; community and region DI total reconciliation; company upgrade rate bounds; independent distinct-lot upgrade totals.

@@ -1,0 +1,567 @@
+priority_order,work_id,lot_id,scope_key,sku,part_name,work_area,option_name,unit,report_date,scheduled_date,schedule_week,planned_qty,received_qty,installed_qty,open_qty,material_on_hand_qty,due_status,material_status,open_estimate
+1,WK-008892,LOT-02075,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-11-26,2026-11-23,748,0,0,748,0,Overdue,Waiting on material,7607.16
+2,WK-008743,LOT-02039,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-11-26,2026-11-23,27,0,0,27,0,Overdue,Waiting on material,4823.28
+3,WK-008438,LOT-01968,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-11-26,2026-11-23,631,631,0,631,631,Overdue,Material ready,1968.72
+4,WK-008529,LOT-01990,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-11-27,2026-11-23,909,0,0,909,0,Overdue,Waiting on material,9326.34
+5,WK-008482,LOT-01978,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-11-27,2026-11-23,30,0,0,30,0,Overdue,Waiting on material,6227.1
+6,WK-008604,LOT-02007,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-11-27,2026-11-23,788,315,0,788,315,Overdue,Partially supplied,4783.16
+7,WK-008459,LOT-01973,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-11-27,2026-11-23,773,0,0,773,0,Overdue,Waiting on material,4777.14
+8,WK-008598,LOT-02006,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-11-27,2026-11-23,791,791,435,356,356,Overdue,Material ready,3684.6
+9,WK-008557,LOT-01996,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-11-27,2026-11-23,17,17,0,17,17,Overdue,Material ready,3036.88
+10,WK-008308,LOT-01937,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-11-27,2026-11-23,35,19,19,16,0,Overdue,Waiting on material,2884.32
+11,WK-008465,LOT-01974,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-11-27,2026-11-23,32,32,17,15,15,Overdue,Material ready,2704.05
+12,WK-008706,LOT-02031,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-11-27,2026-11-23,404,161,0,404,161,Overdue,Partially supplied,2452.28
+13,WK-008765,LOT-02044,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-11-27,2026-11-23,64,35,35,29,0,Overdue,Waiting on material,1440.14
+14,WK-008747,LOT-02040,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-11-27,2026-11-23,373,373,205,168,168,Overdue,Material ready,1038.24
+15,WK-008578,LOT-02001,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-11-27,2026-11-23,417,417,229,188,188,Overdue,Material ready,575.28
+16,WK-008407,LOT-01961,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-11-28,2026-11-23,584,0,0,584,0,Overdue,Waiting on material,3515.68
+17,WK-008917,LOT-02080,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-11-28,2026-11-23,16,6,0,16,6,Overdue,Partially supplied,3350.88
+18,WK-008587,LOT-02003,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-11-28,2026-11-23,17,6,0,17,6,Overdue,Partially supplied,3064.59
+19,WK-008532,LOT-01990,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-11-28,2026-11-23,42,42,23,19,19,Overdue,Material ready,1876.44
+20,WK-008696,LOT-02029,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-11-28,2026-11-23,428,428,235,193,193,Overdue,Material ready,1183.09
+21,WK-008901,LOT-02076,Interior Finish / Countertops,CT-302,Laminate surface,Bath,Standard finish,sq ft,2026-12-16,2026-11-28,2026-11-23,28,28,15,13,13,Overdue,Material ready,651.3
+22,WK-008664,LOT-02021,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-11-29,2026-11-23,30,12,0,30,12,Overdue,Partially supplied,5554.8
+23,WK-008468,LOT-01975,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-11-29,2026-11-23,899,899,494,405,405,Overdue,Material ready,4118.85
+24,WK-008464,LOT-01974,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-11-29,2026-11-23,620,620,0,620,620,Overdue,Material ready,3763.4
+25,WK-008504,LOT-01983,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-11-29,2026-11-23,33,33,0,33,33,Overdue,Material ready,3259.08
+26,WK-008933,LOT-02084,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-11-29,2026-11-23,472,0,0,472,0,Overdue,Waiting on material,2841.44
+27,WK-008767,LOT-02045,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-11-29,2026-11-23,788,315,0,788,315,Overdue,Partially supplied,2458.56
+28,WK-008470,LOT-01975,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-11-29,2026-11-23,23,23,12,11,11,Overdue,Material ready,2262.81
+29,WK-008717,LOT-02033,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-11-29,2026-11-23,41,41,22,19,19,Overdue,Material ready,1842.81
+30,WK-008670,LOT-02022,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-11-29,2026-11-23,34,34,0,34,34,Overdue,Material ready,1673.14
+31,WK-008884,LOT-02073,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-11-30,2026-11-30,901,901,0,901,901,Overdue,Material ready,9163.17
+32,WK-008698,LOT-02029,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-11-30,2026-11-30,22,8,0,22,8,Overdue,Partially supplied,4001.8
+33,WK-008614,LOT-02009,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-11-30,2026-11-30,22,0,0,22,0,Overdue,Waiting on material,3965.94
+34,WK-008545,LOT-01993,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-11-30,2026-11-30,31,12,0,31,12,Overdue,Partially supplied,3006.69
+35,WK-008570,LOT-01999,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-11-30,2026-11-30,26,26,14,12,12,Overdue,Material ready,2490.84
+36,WK-008515,LOT-01986,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-11-30,2026-11-30,24,24,13,11,11,Overdue,Material ready,1965.04
+37,WK-008447,LOT-01970,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-11-30,2026-11-30,616,338,338,278,0,Overdue,Waiting on material,1673.56
+38,WK-008492,LOT-01980,Interior Finish / Countertops,CT-301,Quartz surface,Bath,Upgraded finish,sq ft,2026-12-16,2026-11-30,2026-11-30,20,20,11,9,9,Overdue,Material ready,888.84
+39,WK-008677,LOT-02024,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-01,2026-11-30,28,11,0,28,11,Overdue,Partially supplied,5138.84
+40,WK-008729,LOT-02036,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-01,2026-11-30,27,27,0,27,27,Overdue,Material ready,4823.28
+41,WK-008904,LOT-02077,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-01,2026-11-30,18,18,0,18,18,Overdue,Material ready,3332.88
+42,WK-008462,LOT-01973,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-01,2026-11-30,58,58,31,27,27,Overdue,Material ready,2690.55
+43,WK-008754,LOT-02042,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-01,2026-11-30,727,727,399,328,328,Overdue,Material ready,1990.96
+44,WK-008864,LOT-02068,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-01,2026-11-30,722,397,397,325,0,Overdue,Waiting on material,994.5
+45,WK-008520,LOT-01987,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-01,2026-11-30,36,36,19,17,17,Overdue,Material ready,851.7
+46,WK-008777,LOT-02047,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-01,2026-11-30,37,37,20,17,17,Overdue,Material ready,851.7
+47,WK-008507,LOT-01984,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-02,2026-11-30,30,0,0,30,0,Overdue,Waiting on material,6338.7
+48,WK-008484,LOT-01979,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-02,2026-11-30,511,511,0,511,511,Overdue,Material ready,3157.98
+49,WK-008891,LOT-02074,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-03,2026-11-30,53,0,0,53,0,Overdue,Waiting on material,5187.64
+50,WK-008451,LOT-01971,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-03,2026-11-30,452,452,0,452,452,Overdue,Material ready,4637.52
+51,WK-008593,LOT-02004,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-03,2026-11-30,48,26,26,22,0,Overdue,Waiting on material,1102.2
+52,WK-008450,LOT-01970,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-03,2026-11-30,46,46,25,21,21,Overdue,Material ready,1024.17
+53,WK-008779,LOT-02048,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-03,2026-11-30,318,174,174,144,0,Overdue,Waiting on material,874.08
+54,WK-008938,LOT-02085,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-04,2026-11-30,802,802,0,802,802,Overdue,Material ready,4868.14
+55,WK-008301,LOT-01936,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-04,2026-11-30,412,185,0,412,185,Overdue,Partially supplied,4152.96
+56,WK-008354,LOT-01948,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-04,2026-11-30,16,0,0,16,0,Overdue,Waiting on material,2858.24
+57,WK-008524,LOT-01988,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-04,2026-11-30,57,22,0,57,22,Overdue,Partially supplied,2830.62
+58,WK-008870,LOT-02069,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-04,2026-11-30,58,58,31,27,27,Overdue,Material ready,2666.52
+59,WK-008421,LOT-01964,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-04,2026-11-30,27,14,14,13,0,Overdue,Waiting on material,2650.05
+60,WK-008331,LOT-01942,Interior Finish / Countertops,CT-301,Quartz surface,Bath,Upgraded finish,sq ft,2026-12-16,2026-12-04,2026-11-30,26,26,0,26,26,Overdue,Material ready,2521.74
+61,WK-008854,LOT-02065,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-04,2026-11-30,49,49,0,49,49,Overdue,Material ready,2454.9
+62,WK-008638,LOT-02015,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-04,2026-11-30,779,311,0,779,311,Overdue,Partially supplied,2383.74
+63,WK-008346,LOT-01946,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-04,2026-11-30,20,11,11,9,0,Overdue,Waiting on material,1607.76
+64,WK-008328,LOT-01942,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-04,2026-11-30,384,0,0,384,0,Overdue,Waiting on material,1175.04
+65,WK-008880,LOT-02072,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-04,2026-11-30,413,413,227,186,186,Overdue,Material ready,1129.02
+66,WK-008786,LOT-02049,Interior Finish / Countertops,CT-301,Quartz surface,Bath,Upgraded finish,sq ft,2026-12-16,2026-12-04,2026-11-30,22,12,12,10,0,Overdue,Waiting on material,1005.3
+67,WK-008356,LOT-01949,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-05,2026-11-30,784,352,0,784,352,Overdue,Partially supplied,7973.28
+68,WK-008922,LOT-02081,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-05,2026-11-30,66,66,0,66,66,Overdue,Material ready,6401.34
+69,WK-008596,LOT-02005,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-05,2026-11-30,27,10,0,27,10,Overdue,Partially supplied,4999.32
+70,WK-008347,LOT-01946,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-05,2026-11-30,50,50,0,50,50,Overdue,Material ready,4849.5
+71,WK-008344,LOT-01946,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-05,2026-11-30,705,0,0,705,0,Overdue,Waiting on material,4244.1
+72,WK-008307,LOT-01937,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-05,2026-11-30,420,189,0,420,189,Overdue,Partially supplied,2549.4
+73,WK-008333,LOT-01943,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-05,2026-11-30,313,0,0,313,0,Overdue,Waiting on material,1899.91
+74,WK-008487,LOT-01979,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-05,2026-11-30,37,0,0,37,0,Overdue,Waiting on material,1853.7
+75,WK-008887,LOT-02073,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-06,2026-11-30,59,23,0,59,23,Overdue,Partially supplied,5774.92
+76,WK-008499,LOT-01982,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-06,2026-11-30,22,22,0,22,22,Overdue,Material ready,4525.62
+77,WK-008798,LOT-02052,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-06,2026-11-30,40,40,0,40,40,Overdue,Material ready,4021.2
+78,WK-008930,LOT-02083,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-06,2026-11-30,19,7,0,19,7,Overdue,Partially supplied,3873.15
+79,WK-008371,LOT-01952,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-06,2026-11-30,50,50,27,23,23,Overdue,Material ready,2230.77
+80,WK-008576,LOT-02000,Interior Finish / Countertops,CT-301,Quartz surface,Bath,Upgraded finish,sq ft,2026-12-16,2026-12-06,2026-11-30,21,21,0,21,21,Overdue,Material ready,2055.48
+81,WK-008423,LOT-01964,Interior Finish / Countertops,CT-301,Quartz surface,Bath,Upgraded finish,sq ft,2026-12-16,2026-12-06,2026-11-30,27,27,14,13,13,Overdue,Material ready,1260.87
+82,WK-008400,LOT-01959,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-06,2026-11-30,356,160,0,356,160,Overdue,Partially supplied,1100.04
+83,WK-008916,LOT-02080,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-06,2026-11-30,330,181,181,149,0,Overdue,Waiting on material,469.35
+84,WK-008714,LOT-02033,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-07,2026-12-07,883,0,0,883,0,Overdue,Waiting on material,8900.64
+85,WK-008771,LOT-02046,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-07,2026-12-07,745,298,0,745,298,Overdue,Partially supplied,4648.8
+86,WK-008483,LOT-01978,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-07,2026-12-07,42,0,0,42,0,Overdue,Waiting on material,4147.92
+87,WK-008660,LOT-02020,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-07,2026-12-07,16,6,0,16,6,Overdue,Partially supplied,3321.12
+88,WK-008353,LOT-01948,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-07,2026-12-07,288,0,0,288,0,Overdue,Waiting on material,881.28
+89,WK-008762,LOT-02044,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-08,2026-12-07,568,568,0,568,568,Overdue,Material ready,5827.68
+90,WK-008417,LOT-01963,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-08,2026-12-07,27,10,0,27,10,Overdue,Partially supplied,5554.17
+91,WK-008763,LOT-02044,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-08,2026-12-07,719,0,0,719,0,Overdue,Waiting on material,4407.47
+92,WK-008629,LOT-02013,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-08,2026-12-07,430,430,0,430,430,Overdue,Material ready,4373.1
+93,WK-008396,LOT-01958,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-08,2026-12-07,447,0,0,447,0,Overdue,Waiting on material,2690.94
+94,WK-008849,LOT-02064,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-08,2026-12-07,57,57,31,26,26,Overdue,Material ready,1268.02
+95,WK-008324,LOT-01941,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-08,2026-12-07,241,0,0,241,0,Overdue,Waiting on material,744.69
+96,WK-008651,LOT-02018,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-08,2026-12-07,446,446,245,201,201,Overdue,Material ready,627.12
+97,WK-008594,LOT-02005,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-09,2026-12-07,653,0,0,653,0,Overdue,Waiting on material,6823.85
+98,WK-008486,LOT-01979,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-09,2026-12-07,30,0,0,30,0,Overdue,Waiting on material,5505.9
+99,WK-008851,LOT-02065,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-09,2026-12-07,882,882,0,882,882,Overdue,Material ready,5450.76
+100,WK-008364,LOT-01951,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-09,2026-12-07,406,0,0,406,0,Overdue,Waiting on material,4129.02
+101,WK-008575,LOT-02000,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-09,2026-12-07,42,42,0,42,42,Overdue,Material ready,4110.96
+102,WK-008382,LOT-01955,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-09,2026-12-07,397,0,0,397,0,Overdue,Waiting on material,4037.49
+103,WK-008772,LOT-02046,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-09,2026-12-07,17,17,0,17,17,Overdue,Material ready,3591.93
+104,WK-008671,LOT-02023,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-09,2026-12-07,575,575,0,575,575,Overdue,Material ready,3490.25
+105,WK-008390,LOT-01957,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-09,2026-12-07,478,215,0,478,215,Overdue,Partially supplied,2901.46
+106,WK-008363,LOT-01950,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-09,2026-12-07,56,56,30,26,26,Overdue,Material ready,1268.02
+107,WK-008481,LOT-01978,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-09,2026-12-07,717,717,394,323,323,Overdue,Material ready,1007.76
+108,WK-008387,LOT-01956,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-09,2026-12-07,323,145,0,323,145,Overdue,Partially supplied,988.38
+109,WK-008766,LOT-02045,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-10,2026-12-07,930,0,0,930,0,Overdue,Waiting on material,9541.8
+110,WK-008746,LOT-02040,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-10,2026-12-07,778,778,0,778,778,Overdue,Material ready,8052.3
+111,WK-008882,LOT-02072,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-10,2026-12-07,34,13,0,34,13,Overdue,Partially supplied,6129.18
+112,WK-008426,LOT-01965,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-10,2026-12-07,29,0,0,29,0,Overdue,Waiting on material,6073.47
+113,WK-008310,LOT-01938,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-10,2026-12-07,851,0,0,851,0,Overdue,Waiting on material,5123.02
+114,WK-008302,LOT-01936,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-10,2026-12-07,486,218,0,486,218,Overdue,Partially supplied,2925.72
+115,WK-008817,LOT-02057,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-10,2026-12-07,551,303,303,248,0,Overdue,Waiting on material,2522.16
+116,WK-008736,LOT-02038,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-10,2026-12-07,873,873,480,393,393,Overdue,Material ready,2365.86
+117,WK-008341,LOT-01945,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-10,2026-12-07,362,162,0,362,162,Overdue,Partially supplied,2197.34
+118,WK-008769,LOT-02045,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-10,2026-12-07,48,48,26,22,22,Overdue,Material ready,2172.72
+119,WK-008337,LOT-01944,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-10,2026-12-07,354,0,0,354,0,Overdue,Waiting on material,2131.08
+120,WK-008797,LOT-02052,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-10,2026-12-07,21,11,11,10,0,Overdue,Waiting on material,2112.9
+121,WK-008745,LOT-02039,Interior Finish / Countertops,CT-301,Quartz surface,Bath,Upgraded finish,sq ft,2026-12-16,2026-12-10,2026-12-07,19,19,0,19,19,Overdue,Material ready,1842.81
+122,WK-008592,LOT-02004,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-10,2026-12-07,18,9,9,9,0,Overdue,Waiting on material,1651.77
+123,WK-008750,LOT-02041,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-10,2026-12-07,535,535,294,241,241,Overdue,Material ready,1477.33
+124,WK-008374,LOT-01953,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-10,2026-12-07,378,0,0,378,0,Overdue,Waiting on material,1168.02
+125,WK-008372,LOT-01952,Interior Finish / Countertops,CT-302,Laminate surface,Bath,Standard finish,sq ft,2026-12-16,2026-12-10,2026-12-07,22,8,0,22,8,Overdue,Partially supplied,1072.94
+126,WK-008485,LOT-01979,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-10,2026-12-07,272,149,149,123,0,Overdue,Waiting on material,387.45
+127,WK-008332,LOT-01943,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-11,2026-12-07,728,0,0,728,0,Overdue,Waiting on material,7403.76
+128,WK-008399,LOT-01959,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-11,2026-12-07,713,0,0,713,0,Overdue,Waiting on material,7251.21
+129,WK-008705,LOT-02031,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-11,2026-12-07,627,250,0,627,250,Overdue,Partially supplied,6376.59
+130,WK-008361,LOT-01950,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-11,2026-12-07,641,0,0,641,0,Overdue,Waiting on material,3858.82
+131,WK-008857,LOT-02066,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-11,2026-12-07,21,8,0,21,8,Overdue,Partially supplied,3819.9
+132,WK-008488,LOT-01980,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-11,2026-12-07,369,369,0,369,369,Overdue,Material ready,3785.94
+133,WK-008395,LOT-01958,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-11,2026-12-07,558,0,0,558,0,Overdue,Waiting on material,3359.16
+134,WK-008373,LOT-01953,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-11,2026-12-07,528,0,0,528,0,Overdue,Waiting on material,3204.96
+135,WK-008383,LOT-01955,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-11,2026-12-07,791,355,0,791,355,Overdue,Partially supplied,2444.19
+136,WK-008449,LOT-01970,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-11,2026-12-07,24,24,13,11,11,Overdue,Material ready,2242.35
+137,WK-008802,LOT-02053,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-11,2026-12-07,45,45,0,45,45,Overdue,Material ready,2214.45
+138,WK-008559,LOT-01997,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-11,2026-12-07,413,227,227,186,0,Overdue,Waiting on material,1160.64
+139,WK-008674,LOT-02023,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-11,2026-12-07,48,48,26,22,22,Overdue,Material ready,1082.62
+140,WK-008539,LOT-01992,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-11,2026-12-07,333,333,0,333,333,Overdue,Material ready,1028.97
+141,WK-008622,LOT-02011,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-11,2026-12-07,287,157,157,130,0,Overdue,Waiting on material,789.1
+142,WK-008312,LOT-01938,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-12,2026-12-07,31,12,0,31,12,Overdue,Partially supplied,6319.35
+143,WK-008862,LOT-02067,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-12,2026-12-07,56,56,0,56,56,Overdue,Material ready,5530.56
+144,WK-008617,LOT-02010,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-12,2026-12-07,634,634,0,634,634,Overdue,Material ready,3848.38
+145,WK-008330,LOT-01942,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-12,2026-12-07,56,30,30,26,0,Overdue,Waiting on material,2521.74
+146,WK-008810,LOT-02055,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-12,2026-12-07,640,352,352,288,0,Overdue,Waiting on material,1765.44
+147,WK-008872,LOT-02070,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-12,2026-12-07,547,547,0,547,547,Overdue,Material ready,1673.82
+148,WK-008381,LOT-01954,Interior Finish / Countertops,CT-301,Quartz surface,Bath,Upgraded finish,sq ft,2026-12-16,2026-12-12,2026-12-07,18,18,9,9,9,Overdue,Material ready,872.91
+149,WK-008730,LOT-02036,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-13,2026-12-07,51,20,0,51,20,Overdue,Partially supplied,4946.49
+150,WK-008311,LOT-01938,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-13,2026-12-07,797,0,0,797,0,Overdue,Waiting on material,4797.94
+151,WK-008613,LOT-02009,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-13,2026-12-07,529,0,0,529,0,Overdue,Waiting on material,3211.03
+152,WK-008409,LOT-01961,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-13,2026-12-07,33,18,18,15,0,Overdue,Waiting on material,3057.75
+153,WK-008782,LOT-02049,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-13,2026-12-07,932,512,512,420,0,Overdue,Waiting on material,2620.8
+154,WK-008708,LOT-02031,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-13,2026-12-07,48,48,0,48,48,Overdue,Material ready,2362.08
+155,WK-008800,LOT-02053,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-13,2026-12-07,726,726,0,726,726,Overdue,Material ready,2243.34
+156,WK-008408,LOT-01961,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-13,2026-12-07,740,407,407,333,0,Overdue,Waiting on material,2004.66
+157,WK-008724,LOT-02035,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-13,2026-12-07,715,715,393,322,322,Overdue,Material ready,1938.44
+158,WK-008595,LOT-02005,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-13,2026-12-07,736,736,404,332,332,Overdue,Material ready,1052.44
+159,WK-008315,LOT-01939,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-14,2026-12-14,890,400,0,890,400,Overdue,Partially supplied,9051.3
+160,WK-008621,LOT-02011,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-14,2026-12-14,747,747,0,747,747,Overdue,Material ready,7596.99
+161,WK-008327,LOT-01942,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-14,2026-12-14,565,254,0,565,254,Overdue,Partially supplied,5695.2
+162,WK-008912,LOT-02079,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-14,2026-12-14,27,0,0,27,0,Overdue,Waiting on material,5554.17
+163,WK-008349,LOT-01947,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-14,2026-12-14,792,356,0,792,356,Overdue,Partially supplied,2447.28
+164,WK-008404,LOT-01960,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-14,2026-12-14,362,0,0,362,0,Overdue,Waiting on material,2179.24
+165,WK-008391,LOT-01957,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-14,2026-12-14,251,0,0,251,0,Overdue,Waiting on material,1523.57
+166,WK-008498,LOT-01982,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-14,2026-12-14,447,447,245,202,202,Overdue,Material ready,1226.14
+167,WK-008586,LOT-02003,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-14,2026-12-14,258,258,0,258,258,Overdue,Material ready,797.22
+168,WK-008731,LOT-02037,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-15,2026-12-14,566,226,0,566,226,Overdue,Partially supplied,5807.16
+169,WK-008348,LOT-01947,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-15,2026-12-14,440,198,0,440,198,Overdue,Partially supplied,4474.8
+170,WK-008460,LOT-01973,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-15,2026-12-14,697,0,0,697,0,Overdue,Waiting on material,4307.46
+171,WK-008844,LOT-02063,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-15,2026-12-14,57,0,0,57,0,Overdue,Waiting on material,2830.62
+172,WK-008494,LOT-01981,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-15,2026-12-14,453,181,0,453,181,Overdue,Partially supplied,2749.71
+173,WK-008456,LOT-01972,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-15,2026-12-14,374,0,0,374,0,Overdue,Waiting on material,2270.18
+174,WK-008325,LOT-01941,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-15,2026-12-14,20,20,11,9,9,Overdue,Material ready,1851.39
+175,WK-008469,LOT-01975,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-15,2026-12-14,529,529,0,529,529,Overdue,Material ready,1634.61
+176,WK-008568,LOT-01999,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-16,2026-12-14,929,0,0,929,0,Due today,Waiting on material,5694.77
+177,WK-008437,LOT-01968,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-16,2026-12-14,780,312,0,780,312,Due today,Partially supplied,4781.4
+178,WK-008352,LOT-01948,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-16,2026-12-14,773,0,0,773,0,Due today,Waiting on material,4653.46
+179,WK-008401,LOT-01959,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-16,2026-12-14,25,0,0,25,0,Due today,Waiting on material,4506.75
+180,WK-008764,LOT-02044,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-16,2026-12-14,16,6,0,16,6,Due today,Partially supplied,3321.12
+181,WK-008549,LOT-01994,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-16,2026-12-14,17,0,0,17,0,Due today,Waiting on material,3036.88
+182,WK-008794,LOT-02051,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-16,2026-12-14,48,48,0,48,48,Due today,Material ready,2404.8
+183,WK-008828,LOT-02059,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-16,2026-12-14,41,16,0,41,16,Due today,Partially supplied,2036.06
+184,WK-008357,LOT-01949,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-16,2026-12-14,590,0,0,590,0,Due today,Waiting on material,1823.1
+185,WK-008845,LOT-02063,Interior Finish / Countertops,CT-302,Laminate surface,Bath,Standard finish,sq ft,2026-12-16,2026-12-16,2026-12-14,29,29,0,29,29,Due today,Material ready,1440.14
+186,WK-008675,LOT-02024,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-17,2026-12-14,923,0,0,923,0,Next 14 days,Waiting on material,9553.05
+187,WK-008821,LOT-02058,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-17,2026-12-14,893,893,0,893,893,Next 14 days,Material ready,9081.81
+188,WK-008336,LOT-01944,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-17,2026-12-14,818,0,0,818,0,Next 14 days,Waiting on material,8245.44
+189,WK-008718,LOT-02034,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-17,2026-12-14,520,0,0,520,0,Next 14 days,Waiting on material,5288.4
+190,WK-008843,LOT-02063,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-17,2026-12-14,24,24,0,24,24,Next 14 days,Material ready,4365.6
+191,WK-008925,LOT-02082,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-17,2026-12-14,695,278,0,695,278,Next 14 days,Partially supplied,4260.35
+192,WK-008818,LOT-02057,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-17,2026-12-14,540,0,0,540,0,Next 14 days,Waiting on material,3277.8
+193,WK-008496,LOT-01981,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-17,2026-12-14,32,12,0,32,12,Next 14 days,Partially supplied,3132.16
+194,WK-008932,LOT-02084,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-17,2026-12-14,466,466,0,466,466,Next 14 days,Material ready,2805.32
+195,WK-008871,LOT-02070,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-17,2026-12-14,595,595,208,387,387,Next 14 days,Material ready,2329.74
+196,WK-008632,LOT-02013,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-17,2026-12-14,43,0,0,43,0,Next 14 days,Waiting on material,2116.03
+197,WK-008316,LOT-01939,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-17,2026-12-14,269,0,0,269,0,Next 14 days,Waiting on material,1632.83
+198,WK-008428,LOT-01966,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-18,2026-12-14,740,0,0,740,0,Next 14 days,Waiting on material,7459.2
+199,WK-008583,LOT-02002,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-18,2026-12-14,31,31,0,31,31,Next 14 days,Material ready,5537.84
+200,WK-008848,LOT-02064,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-18,2026-12-14,29,0,0,29,0,Next 14 days,Waiting on material,5180.56
+201,WK-008388,LOT-01956,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-18,2026-12-14,19,7,0,19,7,Next 14 days,Partially supplied,3394.16
+202,WK-008508,LOT-01984,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-18,2026-12-14,45,18,0,45,18,Next 14 days,Partially supplied,2274.75
+203,WK-008726,LOT-02035,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-18,2026-12-14,45,0,0,45,0,Next 14 days,Waiting on material,2194.65
+204,WK-008715,LOT-02033,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-18,2026-12-14,314,0,0,314,0,Next 14 days,Waiting on material,1890.28
+205,WK-008591,LOT-02004,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-18,2026-12-14,440,154,154,286,0,Next 14 days,Waiting on material,900.9
+206,WK-008735,LOT-02037,Interior Finish / Countertops,CT-302,Laminate surface,Bath,Standard finish,sq ft,2026-12-16,2026-12-18,2026-12-14,18,0,0,18,0,Next 14 days,Waiting on material,893.88
+207,WK-008432,LOT-01967,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-19,2026-12-14,936,374,0,936,374,Next 14 days,Partially supplied,9434.88
+208,WK-008926,LOT-02082,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-19,2026-12-14,32,0,0,32,0,Next 14 days,Waiting on material,6642.24
+209,WK-008784,LOT-02049,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-19,2026-12-14,35,14,0,35,14,Next 14 days,Partially supplied,6480.6
+210,WK-008680,LOT-02025,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-19,2026-12-14,618,0,0,618,0,Next 14 days,Waiting on material,3720.36
+211,WK-008445,LOT-01969,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-19,2026-12-14,38,15,0,38,15,Next 14 days,Partially supplied,3685.62
+212,WK-008369,LOT-01952,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-19,2026-12-14,625,281,0,625,281,Next 14 days,Partially supplied,1912.5
+213,WK-008538,LOT-01992,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-19,2026-12-14,464,464,162,302,302,Next 14 days,Material ready,1833.14
+214,WK-008420,LOT-01964,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-19,2026-12-14,317,317,0,317,317,Next 14 days,Material ready,970.02
+215,WK-008877,LOT-02071,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-20,2026-12-14,30,30,0,30,30,Next 14 days,Material ready,6227.1
+216,WK-008368,LOT-01952,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-20,2026-12-14,437,0,0,437,0,Next 14 days,Waiting on material,4404.96
+217,WK-008781,LOT-02048,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-20,2026-12-14,37,37,0,37,37,Next 14 days,Material ready,3621.56
+218,WK-008801,LOT-02053,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-20,2026-12-14,30,10,10,20,0,Next 14 days,Waiting on material,3605.4
+219,WK-008403,LOT-01960,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-20,2026-12-14,492,0,0,492,0,Next 14 days,Waiting on material,2961.84
+220,WK-008339,LOT-01944,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-20,2026-12-14,57,57,0,57,57,Next 14 days,Material ready,2779.89
+221,WK-008500,LOT-01982,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-20,2026-12-14,49,49,0,49,49,Next 14 days,Material ready,2411.29
+222,WK-008320,LOT-01940,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-20,2026-12-14,358,0,0,358,0,Next 14 days,Waiting on material,2155.16
+223,WK-008416,LOT-01963,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-20,2026-12-14,349,139,0,349,139,Next 14 days,Partially supplied,2118.43
+224,WK-008345,LOT-01946,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-20,2026-12-14,344,0,0,344,0,Next 14 days,Waiting on material,1052.64
+225,WK-008652,LOT-02018,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-21,2026-12-21,32,32,0,32,32,Next 14 days,Material ready,6642.24
+226,WK-008644,LOT-02016,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-21,2026-12-21,48,19,0,48,19,Next 14 days,Partially supplied,4655.52
+227,WK-008641,LOT-02016,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-21,2026-12-21,450,450,0,450,450,Next 14 days,Material ready,4536.0
+228,WK-008566,LOT-01998,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-21,2026-12-21,38,0,0,38,0,Next 14 days,Waiting on material,3752.88
+229,WK-008474,LOT-01976,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-21,2026-12-21,19,7,0,19,7,Next 14 days,Partially supplied,3456.1
+230,WK-008306,LOT-01937,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-21,2026-12-21,529,0,0,529,0,Next 14 days,Waiting on material,3211.03
+231,WK-008684,LOT-02026,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-21,2026-12-21,500,500,0,500,500,Next 14 days,Material ready,3065.0
+232,WK-008663,LOT-02021,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-21,2026-12-21,375,375,0,375,375,Next 14 days,Material ready,1188.75
+233,WK-008879,LOT-02071,Interior Finish / Countertops,CT-302,Laminate surface,Bath,Standard finish,sq ft,2026-12-16,2026-12-21,2026-12-21,26,26,9,17,17,Next 14 days,Material ready,844.22
+234,WK-008826,LOT-02059,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-21,2026-12-21,285,285,99,186,186,Next 14 days,Material ready,580.32
+235,WK-008850,LOT-02064,Interior Finish / Countertops,CT-302,Laminate surface,Bath,Standard finish,sq ft,2026-12-16,2026-12-21,2026-12-21,14,14,4,10,10,Next 14 days,Material ready,487.7
+236,WK-008915,LOT-02080,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-22,2026-12-21,841,841,0,841,841,Next 14 days,Material ready,8704.35
+237,WK-008757,LOT-02042,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-22,2026-12-21,65,65,0,65,65,Next 14 days,Material ready,6362.2
+238,WK-008827,LOT-02059,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-22,2026-12-21,33,0,0,33,0,Next 14 days,Waiting on material,6002.7
+239,WK-008523,LOT-01988,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-22,2026-12-21,32,32,0,32,32,Next 14 days,Material ready,5820.8
+240,WK-008823,LOT-02058,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-22,2026-12-21,23,23,0,23,23,Next 14 days,Material ready,4731.33
+241,WK-008855,LOT-02066,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-22,2026-12-21,633,253,0,633,253,Next 14 days,Partially supplied,3880.29
+242,WK-008792,LOT-02051,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-22,2026-12-21,586,586,0,586,586,Next 14 days,Material ready,3621.48
+243,WK-008707,LOT-02031,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-22,2026-12-21,17,6,0,17,6,Next 14 days,Partially supplied,3064.59
+244,WK-008914,LOT-02079,Interior Finish / Countertops,CT-301,Quartz surface,Bath,Upgraded finish,sq ft,2026-12-16,2026-12-22,2026-12-21,30,30,0,30,30,Next 14 days,Material ready,2936.4
+245,WK-008378,LOT-01954,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-22,2026-12-21,808,0,0,808,0,Next 14 days,Waiting on material,2472.48
+246,WK-008340,LOT-01945,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-22,2026-12-21,371,0,0,371,0,Next 14 days,Waiting on material,2251.97
+247,WK-008858,LOT-02066,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-22,2026-12-21,36,0,0,36,0,Next 14 days,Waiting on material,1787.76
+248,WK-008741,LOT-02039,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-22,2026-12-21,440,440,154,286,286,Next 14 days,Material ready,1721.72
+249,WK-008875,LOT-02071,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-23,2026-12-21,659,659,0,659,659,Next 14 days,Material ready,6761.34
+250,WK-008379,LOT-01954,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-23,2026-12-21,33,33,0,33,33,Next 14 days,Material ready,6727.05
+251,WK-008444,LOT-01969,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-23,2026-12-21,31,12,0,31,12,Next 14 days,Partially supplied,6319.35
+252,WK-008919,LOT-02081,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-23,2026-12-21,582,582,0,582,582,Next 14 days,Material ready,5866.56
+253,WK-008318,LOT-01939,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-23,2026-12-21,59,59,0,59,59,Next 14 days,Material ready,5774.92
+254,WK-008793,LOT-02051,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-23,2026-12-21,26,0,0,26,0,Next 14 days,Waiting on material,5445.18
+255,WK-008424,LOT-01965,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-23,2026-12-21,491,0,0,491,0,Next 14 days,Waiting on material,5081.85
+256,WK-008910,LOT-02079,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-23,2026-12-21,814,814,0,814,814,Next 14 days,Material ready,4940.98
+257,WK-008519,LOT-01987,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-23,2026-12-21,25,0,0,25,0,Next 14 days,Waiting on material,4588.25
+258,WK-008360,LOT-01950,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-23,2026-12-21,631,0,0,631,0,Next 14 days,Waiting on material,3798.62
+259,WK-008547,LOT-01994,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-23,2026-12-21,578,202,202,376,0,Next 14 days,Waiting on material,3790.08
+260,WK-008699,LOT-02029,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-23,2026-12-21,38,38,0,38,38,Next 14 days,Material ready,3752.88
+261,WK-008908,LOT-02078,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-23,2026-12-21,24,24,8,16,16,Next 14 days,Material ready,3321.12
+262,WK-008365,LOT-01951,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-23,2026-12-21,496,0,0,496,0,Next 14 days,Waiting on material,3010.72
+263,WK-008939,LOT-02085,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-23,2026-12-21,21,21,7,14,14,Next 14 days,Material ready,2879.94
+264,WK-008567,LOT-01998,Interior Finish / Countertops,CT-301,Quartz surface,Bath,Upgraded finish,sq ft,2026-12-16,2026-12-23,2026-12-21,22,8,0,22,8,Next 14 days,Partially supplied,2172.72
+265,WK-008343,LOT-01945,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-23,2026-12-21,49,49,17,32,32,Next 14 days,Material ready,1574.72
+266,WK-008829,LOT-02060,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-24,2026-12-21,843,0,0,843,0,Next 14 days,Waiting on material,8809.35
+267,WK-008319,LOT-01940,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-24,2026-12-21,732,0,0,732,0,Next 14 days,Waiting on material,7378.56
+268,WK-008839,LOT-02062,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-24,2026-12-21,33,33,0,33,33,Next 14 days,Material ready,6110.28
+269,WK-008303,LOT-01936,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-24,2026-12-21,33,33,0,33,33,Next 14 days,Material ready,5895.12
+270,WK-008386,LOT-01956,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-24,2026-12-21,606,0,0,606,0,Next 14 days,Waiting on material,3648.12
+271,WK-008457,LOT-01972,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-24,2026-12-21,30,30,10,20,20,Next 14 days,Material ready,3605.4
+272,WK-008473,LOT-01976,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-24,2026-12-21,542,0,0,542,0,Next 14 days,Waiting on material,3322.46
+273,WK-008560,LOT-01997,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-24,2026-12-21,520,208,0,520,208,Next 14 days,Partially supplied,3244.8
+274,WK-008435,LOT-01967,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-24,2026-12-21,53,21,0,53,21,Next 14 days,Partially supplied,2584.81
+275,WK-008489,LOT-01980,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-24,2026-12-21,669,669,0,669,669,Next 14 days,Material ready,2087.28
+276,WK-008691,LOT-02027,Interior Finish / Countertops,CT-302,Laminate surface,Bath,Standard finish,sq ft,2026-12-16,2026-12-24,2026-12-21,13,13,0,13,13,Next 14 days,Material ready,645.58
+277,WK-008304,LOT-01936,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-25,2026-12-21,61,61,0,61,61,Next 14 days,Material ready,5916.39
+278,WK-008918,LOT-02080,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-25,2026-12-21,53,21,0,53,21,Next 14 days,Partially supplied,5281.45
+279,WK-008323,LOT-01941,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-25,2026-12-21,512,0,0,512,0,Next 14 days,Waiting on material,5207.04
+280,WK-008377,LOT-01954,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-25,2026-12-21,511,229,0,511,229,Next 14 days,Partially supplied,5150.88
+281,WK-008937,LOT-02085,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-25,2026-12-21,453,181,0,453,181,Next 14 days,Partially supplied,4607.01
+282,WK-008475,LOT-01976,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-25,2026-12-21,36,0,0,36,0,Next 14 days,Waiting on material,3555.36
+283,WK-008678,LOT-02024,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-25,2026-12-21,35,14,0,35,14,Next 14 days,Partially supplied,3487.75
+284,WK-008742,LOT-02039,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-25,2026-12-21,435,0,0,435,0,Next 14 days,Waiting on material,2618.7
+285,WK-008796,LOT-02052,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-25,2026-12-21,283,283,0,283,283,Next 14 days,Material ready,897.11
+286,WK-008537,LOT-01991,Interior Finish / Countertops,CT-302,Laminate surface,Bath,Standard finish,sq ft,2026-12-16,2026-12-25,2026-12-21,14,5,0,14,5,Next 14 days,Partially supplied,707.7
+287,WK-008658,LOT-02020,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-26,2026-12-21,883,353,0,883,353,Next 14 days,Partially supplied,9059.58
+288,WK-008497,LOT-01982,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-26,2026-12-21,858,858,0,858,858,Next 14 days,Material ready,8725.86
+289,WK-008897,LOT-02076,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-26,2026-12-21,648,648,0,648,648,Next 14 days,Material ready,6706.8
+290,WK-008367,LOT-01951,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-26,2026-12-21,57,57,0,57,57,Next 14 days,Material ready,5579.16
+291,WK-008873,LOT-02070,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-26,2026-12-21,30,30,0,30,30,Next 14 days,Material ready,5359.2
+292,WK-008625,LOT-02012,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-26,2026-12-21,506,506,0,506,506,Next 14 days,Material ready,5191.56
+293,WK-008413,LOT-01962,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-26,2026-12-21,24,24,0,24,24,Next 14 days,Material ready,4937.04
+294,WK-008503,LOT-01983,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-26,2026-12-21,34,13,11,23,2,Next 14 days,Partially supplied,4774.11
+295,WK-008329,LOT-01942,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-26,2026-12-21,24,24,0,24,24,Next 14 days,Material ready,4287.36
+296,WK-008466,LOT-01974,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-26,2026-12-21,43,17,0,43,17,Next 14 days,Partially supplied,4208.84
+297,WK-008661,LOT-02020,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-26,2026-12-21,51,20,0,51,20,Next 14 days,Partially supplied,2532.66
+298,WK-008655,LOT-02019,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-26,2026-12-21,287,287,100,187,187,Next 14 days,Material ready,589.05
+299,WK-008825,LOT-02059,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-27,2026-12-21,811,0,0,811,0,Next 14 days,Waiting on material,8320.86
+300,WK-008831,LOT-02060,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-27,2026-12-21,25,25,0,25,25,Next 14 days,Material ready,5282.25
+301,WK-008612,LOT-02009,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-27,2026-12-21,518,207,0,518,207,Next 14 days,Partially supplied,5268.06
+302,WK-008653,LOT-02018,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-27,2026-12-21,64,22,22,42,0,Next 14 days,Waiting on material,4147.92
+303,WK-008410,LOT-01961,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-27,2026-12-21,65,65,0,65,65,Next 14 days,Material ready,3170.05
+304,WK-008526,LOT-01989,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-27,2026-12-21,470,188,0,470,188,Next 14 days,Partially supplied,2852.9
+305,WK-008458,LOT-01972,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-27,2026-12-21,38,0,0,38,0,Next 14 days,Waiting on material,1869.98
+306,WK-008929,LOT-02083,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-27,2026-12-21,601,601,0,601,601,Next 14 days,Material ready,1839.06
+307,WK-008634,LOT-02014,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-27,2026-12-21,607,607,212,395,395,Next 14 days,Material ready,1208.7
+308,WK-008603,LOT-02007,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-28,2026-12-28,879,351,0,879,351,Next 14 days,Partially supplied,8939.43
+309,WK-008869,LOT-02069,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-28,2026-12-28,34,0,0,34,0,Next 14 days,Waiting on material,6184.6
+310,WK-008683,LOT-02026,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-28,2026-12-28,501,501,0,501,501,Next 14 days,Material ready,5140.26
+311,WK-008833,LOT-02061,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-28,2026-12-28,774,309,0,774,309,Next 14 days,Partially supplied,4744.62
+312,WK-008402,LOT-01959,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-28,2026-12-28,47,47,0,47,47,Next 14 days,Material ready,4600.36
+313,WK-008774,LOT-02047,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-28,2026-12-28,712,712,0,712,712,Next 14 days,Material ready,4400.16
+314,WK-008899,LOT-02076,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-28,2026-12-28,23,9,0,23,9,Next 14 days,Partially supplied,4221.19
+315,WK-008814,LOT-02056,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-28,2026-12-28,667,266,0,667,266,Next 14 days,Partially supplied,4088.71
+316,WK-008565,LOT-01998,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-28,2026-12-28,17,17,0,17,17,Next 14 days,Material ready,3528.69
+317,WK-008528,LOT-01989,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-28,2026-12-28,30,30,10,20,20,Next 14 days,Material ready,1957.6
+318,WK-008727,LOT-02036,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-29,2026-12-28,936,374,0,936,374,Next 14 days,Partially supplied,9434.88
+319,WK-008894,LOT-02075,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-29,2026-12-28,36,14,0,36,14,Next 14 days,Partially supplied,7405.56
+320,WK-008890,LOT-02074,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-29,2026-12-28,25,0,0,25,0,Next 14 days,Waiting on material,5142.75
+321,WK-008656,LOT-02019,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-29,2026-12-28,24,24,0,24,24,Next 14 days,Material ready,5026.32
+322,WK-008502,LOT-01983,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-29,2026-12-28,675,675,0,675,675,Next 14 days,Material ready,4137.75
+323,WK-008389,LOT-01956,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-29,2026-12-28,52,52,0,52,52,Next 14 days,Material ready,2536.04
+324,WK-008733,LOT-02037,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-30,2026-12-28,36,36,0,36,36,Next 14 days,Material ready,7472.52
+325,WK-008342,LOT-01945,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-30,2026-12-28,32,12,0,32,12,Next 14 days,Partially supplied,6582.72
+326,WK-008501,LOT-01983,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-30,2026-12-28,635,254,0,635,254,Next 14 days,Partially supplied,6515.1
+327,WK-008703,LOT-02030,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-30,2026-12-28,62,62,0,62,62,Next 14 days,Material ready,6068.56
+328,WK-008540,LOT-01992,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2026-12-30,2026-12-28,29,11,0,29,11,Next 14 days,Partially supplied,5965.59
+329,WK-008521,LOT-01988,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-30,2026-12-28,919,0,0,919,0,Next 14 days,Waiting on material,5633.47
+330,WK-008809,LOT-02055,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-30,2026-12-28,828,828,0,828,828,Next 14 days,Material ready,5075.64
+331,WK-008846,LOT-02064,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-30,2026-12-28,758,265,265,493,0,Next 14 days,Waiting on material,4969.44
+332,WK-008787,LOT-02050,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2026-12-30,2026-12-28,770,308,0,770,308,Next 14 days,Partially supplied,4758.6
+333,WK-008439,LOT-01968,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-30,2026-12-28,25,0,0,25,0,Next 14 days,Waiting on material,4547.5
+334,WK-008795,LOT-02052,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2026-12-30,2026-12-28,600,600,210,390,390,Next 14 days,Material ready,4075.5
+335,WK-008874,LOT-02070,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-30,2026-12-28,48,48,16,32,32,Next 14 days,Material ready,3103.68
+336,WK-008682,LOT-02025,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-30,2026-12-28,55,0,0,55,0,Next 14 days,Waiting on material,2682.35
+337,WK-008530,LOT-01990,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-30,2026-12-28,638,0,0,638,0,Next 14 days,Waiting on material,1990.56
+338,WK-008876,LOT-02071,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-30,2026-12-28,445,445,155,290,290,Next 14 days,Material ready,1777.7
+339,WK-008659,LOT-02020,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2026-12-30,2026-12-28,401,401,140,261,261,Next 14 days,Material ready,1599.93
+340,WK-008626,LOT-02012,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-30,2026-12-28,497,198,0,497,198,Next 14 days,Partially supplied,1550.64
+341,WK-008709,LOT-02031,Interior Finish / Countertops,CT-301,Quartz surface,Bath,Upgraded finish,sq ft,2026-12-16,2026-12-30,2026-12-28,13,0,0,13,0,Next 14 days,Waiting on material,1272.44
+342,WK-008335,LOT-01943,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-31,2026-12-28,66,66,0,66,66,Later,Material ready,6460.08
+343,WK-008832,LOT-02060,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-31,2026-12-28,62,24,0,62,24,Later,Partially supplied,6232.86
+344,WK-008853,LOT-02065,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2026-12-31,2026-12-28,27,27,0,27,27,Later,Material ready,4955.31
+345,WK-008628,LOT-02012,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-31,2026-12-28,44,17,0,44,17,Later,Partially supplied,4345.44
+346,WK-008541,LOT-01992,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2026-12-31,2026-12-28,33,0,0,33,0,Later,Waiting on material,3230.04
+347,WK-008785,LOT-02049,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-31,2026-12-28,55,22,0,55,22,Later,Partially supplied,2780.25
+348,WK-008816,LOT-02056,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-31,2026-12-28,52,0,0,52,0,Later,Waiting on material,2582.32
+349,WK-008479,LOT-01977,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2026-12-31,2026-12-28,51,51,0,51,51,Later,Material ready,2578.05
+350,WK-008666,LOT-02021,Interior Finish / Countertops,CT-302,Laminate surface,Bath,Standard finish,sq ft,2026-12-16,2026-12-31,2026-12-28,27,0,0,27,0,Later,Waiting on material,1364.85
+351,WK-008775,LOT-02047,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2026-12-31,2026-12-28,281,112,0,281,112,Later,Partially supplied,885.15
+352,WK-008350,LOT-01947,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2027-01-01,2026-12-28,36,14,0,36,14,Later,Partially supplied,7405.56
+353,WK-008804,LOT-02054,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2027-01-01,2026-12-28,558,558,0,558,558,Later,Material ready,5624.64
+354,WK-008509,LOT-01985,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2027-01-01,2026-12-28,761,761,0,761,761,Later,Material ready,4748.64
+355,WK-008665,LOT-02021,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2027-01-01,2026-12-28,47,0,0,47,0,Later,Waiting on material,4724.91
+356,WK-008618,LOT-02010,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2027-01-01,2026-12-28,23,23,0,23,23,Later,Material ready,4146.21
+357,WK-008842,LOT-02063,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2027-01-01,2026-12-28,420,420,0,420,420,Later,Material ready,2574.6
+358,WK-008412,LOT-01962,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2027-01-01,2026-12-28,377,377,0,377,377,Later,Material ready,2288.39
+359,WK-008923,LOT-02081,Interior Finish / Countertops,CT-301,Quartz surface,Bath,Upgraded finish,sq ft,2026-12-16,2027-01-01,2026-12-28,22,0,0,22,0,Later,Waiting on material,2133.78
+360,WK-008446,LOT-01969,Interior Finish / Countertops,CT-302,Laminate surface,Bath,Standard finish,sq ft,2026-12-16,2027-01-01,2026-12-28,22,8,0,22,8,Later,Partially supplied,1072.94
+361,WK-008648,LOT-02017,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2027-01-02,2026-12-28,51,51,0,51,51,Later,Material ready,5082.15
+362,WK-008454,LOT-01971,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2027-01-02,2026-12-28,33,0,0,33,0,Later,Waiting on material,3259.08
+363,WK-008554,LOT-01995,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2027-01-02,2026-12-28,59,59,0,59,59,Later,Material ready,2903.39
+364,WK-008514,LOT-01986,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2027-01-02,2026-12-28,623,623,218,405,405,Later,Material ready,2438.1
+365,WK-008480,LOT-01978,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2027-01-02,2026-12-28,377,377,0,377,377,Later,Material ready,2311.01
+366,WK-008838,LOT-02062,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2027-01-03,2026-12-28,746,298,0,746,298,Later,Partially supplied,4655.04
+367,WK-008639,LOT-02015,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2027-01-03,2026-12-28,22,8,0,22,8,Later,Partially supplied,3930.08
+368,WK-008461,LOT-01973,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2027-01-03,2026-12-28,18,18,0,18,18,Later,Material ready,3303.54
+369,WK-008921,LOT-02081,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2027-01-03,2026-12-28,18,18,0,18,18,Later,Material ready,3215.52
+370,WK-008761,LOT-02043,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2027-01-03,2026-12-28,32,32,0,32,32,Later,Material ready,3160.32
+371,WK-008836,LOT-02061,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2027-01-03,2026-12-28,30,30,0,30,30,Later,Material ready,2962.8
+372,WK-008580,LOT-02001,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2027-01-03,2026-12-28,40,16,0,40,16,Later,Partially supplied,1950.8
+373,WK-008789,LOT-02050,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2027-01-04,2027-01-04,34,34,0,34,34,Later,Material ready,7120.62
+374,WK-008495,LOT-01981,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2027-01-04,2027-01-04,30,12,0,30,12,Later,Partially supplied,6171.3
+375,WK-008414,LOT-01962,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2027-01-04,2027-01-04,61,0,0,61,0,Later,Waiting on material,5970.68
+376,WK-008513,LOT-01986,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2027-01-04,2027-01-04,564,564,0,564,564,Later,Material ready,5685.12
+377,WK-008597,LOT-02005,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2027-01-04,2027-01-04,50,50,0,50,50,Later,Material ready,5026.5
+378,WK-008889,LOT-02074,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2027-01-04,2027-01-04,753,753,0,753,753,Later,Material ready,4570.71
+379,WK-008713,LOT-02032,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2027-01-04,2027-01-04,36,36,0,36,36,Later,Material ready,3619.08
+380,WK-008695,LOT-02028,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2027-01-04,2027-01-04,58,23,0,58,23,Later,Partially supplied,2854.18
+381,WK-008744,LOT-02039,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2027-01-04,2027-01-04,53,53,0,53,53,Later,Material ready,2584.81
+382,WK-008668,LOT-02022,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2027-01-04,2027-01-04,788,788,0,788,788,Later,Material ready,2434.92
+383,WK-008544,LOT-01993,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2027-01-04,2027-01-04,20,8,7,13,1,Later,Partially supplied,2322.32
+384,WK-008574,LOT-02000,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2027-01-04,2027-01-04,16,6,5,11,1,Later,Partially supplied,1982.97
+385,WK-008602,LOT-02006,Interior Finish / Countertops,CT-301,Quartz surface,Bath,Upgraded finish,sq ft,2026-12-16,2027-01-04,2027-01-04,12,0,0,12,0,Later,Waiting on material,1195.8
+386,WK-008467,LOT-01974,Interior Finish / Countertops,CT-301,Quartz surface,Bath,Upgraded finish,sq ft,2026-12-16,2027-01-04,2027-01-04,12,12,0,12,12,Later,Material ready,1174.56
+387,WK-008490,LOT-01980,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2027-01-05,2027-01-04,28,0,0,28,0,Later,Waiting on material,5811.96
+388,WK-008662,LOT-02021,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2027-01-05,2027-01-04,790,790,276,514,514,Later,Material ready,5371.3
+389,WK-008712,LOT-02032,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2027-01-05,2027-01-04,29,29,0,29,29,Later,Material ready,5369.64
+390,WK-008886,LOT-02073,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2027-01-05,2027-01-04,29,29,0,29,29,Later,Material ready,5227.83
+391,WK-008893,LOT-02075,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2027-01-05,2027-01-04,720,720,0,720,720,Later,Material ready,4370.4
+392,WK-008697,LOT-02029,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2027-01-05,2027-01-04,632,0,0,632,0,Later,Waiting on material,3874.16
+393,WK-008393,LOT-01957,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2027-01-05,2027-01-04,32,32,0,32,32,Later,Material ready,3132.16
+394,WK-008380,LOT-01954,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2027-01-05,2027-01-04,45,45,0,45,45,Later,Material ready,2194.65
+395,WK-008556,LOT-01996,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2027-01-05,2027-01-04,380,0,0,380,0,Later,Waiting on material,1162.8
+396,WK-008722,LOT-02034,Interior Finish / Countertops,CT-301,Quartz surface,Bath,Upgraded finish,sq ft,2026-12-16,2027-01-05,2027-01-04,15,15,5,10,10,Later,Material ready,978.8
+397,WK-008673,LOT-02023,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2027-01-06,2027-01-04,35,35,0,35,35,Later,Material ready,6309.45
+398,WK-008734,LOT-02037,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2027-01-06,2027-01-04,62,24,0,62,24,Later,Partially supplied,6123.12
+399,WK-008681,LOT-02025,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2027-01-06,2027-01-04,31,31,0,31,31,Later,Material ready,5537.84
+400,WK-008780,LOT-02048,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2027-01-06,2027-01-04,33,33,11,22,22,Later,Material ready,4525.62
+401,WK-008610,LOT-02008,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2027-01-06,2027-01-04,21,7,7,14,0,Later,Waiting on material,2932.02
+402,WK-008425,LOT-01965,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2027-01-06,2027-01-04,456,0,0,456,0,Later,Waiting on material,2818.08
+403,WK-008676,LOT-02024,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2027-01-06,2027-01-04,810,324,0,810,324,Later,Partially supplied,2551.5
+404,WK-008321,LOT-01940,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2027-01-06,2027-01-04,17,17,5,12,12,Later,Material ready,2446.2
+405,WK-008355,LOT-01948,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2027-01-06,2027-01-04,46,46,0,46,46,Later,Material ready,2243.42
+406,WK-008552,LOT-01995,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2027-01-06,2027-01-04,572,228,0,572,228,Later,Partially supplied,1767.48
+407,WK-008550,LOT-01994,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2027-01-06,2027-01-04,46,46,16,30,30,Later,Material ready,1463.1
+408,WK-008601,LOT-02006,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2027-01-07,2027-01-04,51,51,0,51,51,Later,Material ready,5082.15
+409,WK-008688,LOT-02027,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2027-01-07,2027-01-04,709,283,0,709,283,Later,Partially supplied,4346.17
+410,WK-008531,LOT-01990,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2027-01-07,2027-01-04,17,17,0,17,17,Later,Material ready,3092.3
+411,WK-008511,LOT-01985,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2027-01-07,2027-01-04,22,8,7,15,1,Later,Partially supplied,2777.4
+412,WK-008563,LOT-01998,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2027-01-07,2027-01-04,434,173,0,434,173,Later,Partially supplied,2660.42
+413,WK-008669,LOT-02022,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2027-01-07,2027-01-04,18,18,6,12,12,Later,Material ready,2468.52
+414,WK-008902,LOT-02077,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2027-01-07,2027-01-04,370,148,0,370,148,Later,Partially supplied,2308.8
+415,WK-008452,LOT-01971,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2027-01-07,2027-01-04,675,675,0,675,675,Later,Material ready,2106.0
+416,WK-008471,LOT-01975,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2027-01-07,2027-01-04,31,31,0,31,31,Later,Material ready,1525.51
+417,WK-008759,LOT-02043,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2027-01-07,2027-01-04,565,565,197,368,368,Later,Material ready,1148.16
+418,WK-008791,LOT-02051,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2027-01-08,2027-01-04,807,0,0,807,0,Later,Waiting on material,4987.26
+419,WK-008605,LOT-02007,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2027-01-08,2027-01-04,26,26,0,26,26,Later,Material ready,4687.02
+420,WK-008934,LOT-02084,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2027-01-08,2027-01-04,22,8,0,22,8,Later,Partially supplied,3930.08
+421,WK-008866,LOT-02068,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2027-01-08,2027-01-04,40,0,0,40,0,Later,Waiting on material,3879.6
+422,WK-008758,LOT-02043,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2027-01-08,2027-01-04,569,569,0,569,569,Later,Material ready,3487.97
+423,WK-008516,LOT-01986,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2027-01-08,2027-01-04,35,14,0,35,14,Later,Partially supplied,3394.65
+424,WK-008935,LOT-02084,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2027-01-08,2027-01-04,33,33,0,33,33,Later,Material ready,3200.67
+425,WK-008657,LOT-02019,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2027-01-08,2027-01-04,52,52,0,52,52,Later,Material ready,2605.2
+426,WK-008847,LOT-02064,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2027-01-08,2027-01-04,583,233,204,379,29,Later,Partially supplied,2281.58
+427,WK-008931,LOT-02083,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2027-01-08,2027-01-04,32,32,0,32,32,Later,Material ready,1560.64
+428,WK-008627,LOT-02012,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2027-01-09,2027-01-04,34,0,0,34,0,Later,Waiting on material,6184.6
+429,WK-008453,LOT-01971,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2027-01-09,2027-01-04,24,24,0,24,24,Later,Material ready,4981.68
+430,WK-008883,LOT-02072,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2027-01-09,2027-01-04,61,24,21,40,3,Later,Partially supplied,3915.2
+431,WK-008790,LOT-02050,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2027-01-09,2027-01-04,63,63,0,63,63,Later,Material ready,3156.3
+432,WK-008406,LOT-01960,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2027-01-09,2027-01-04,32,32,0,32,32,Later,Material ready,3103.68
+433,WK-008418,LOT-01963,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2027-01-09,2027-01-04,59,23,0,59,23,Later,Partially supplied,2903.39
+434,WK-008859,LOT-02067,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2027-01-09,2027-01-04,428,428,0,428,428,Later,Material ready,2623.64
+435,WK-008885,LOT-02073,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2027-01-09,2027-01-04,432,432,0,432,432,Later,Material ready,2622.24
+436,WK-008807,LOT-02054,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2027-01-09,2027-01-04,33,13,0,33,13,Later,Partially supplied,1609.41
+437,WK-008881,LOT-02072,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2027-01-09,2027-01-04,787,314,275,512,39,Later,Partially supplied,1582.08
+438,WK-008573,LOT-02000,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2027-01-09,2027-01-04,272,272,0,272,272,Later,Material ready,840.48
+439,WK-008546,LOT-01993,Interior Finish / Countertops,CT-302,Laminate surface,Bath,Standard finish,sq ft,2026-12-16,2027-01-09,2027-01-04,16,6,0,16,6,Later,Partially supplied,780.32
+440,WK-008542,LOT-01993,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2027-01-10,2027-01-04,602,240,0,602,240,Later,Partially supplied,6068.16
+441,WK-008685,LOT-02026,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2027-01-10,2027-01-04,29,11,0,29,11,Later,Partially supplied,6019.53
+442,WK-008770,LOT-02046,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2027-01-10,2027-01-04,821,328,0,821,328,Later,Partially supplied,5123.04
+443,WK-008906,LOT-02078,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2027-01-10,2027-01-04,809,809,0,809,809,Later,Material ready,4959.17
+444,WK-008577,LOT-02001,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2027-01-10,2027-01-04,818,327,0,818,327,Later,Partially supplied,4924.36
+445,WK-008643,LOT-02016,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2027-01-10,2027-01-04,21,21,0,21,21,Later,Material ready,4280.85
+446,WK-008867,LOT-02069,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2027-01-10,2027-01-04,544,217,0,544,217,Later,Partially supplied,3334.72
+447,WK-008824,LOT-02058,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2027-01-10,2027-01-04,59,59,20,39,39,Later,Material ready,1919.19
+448,WK-008548,LOT-01994,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2027-01-10,2027-01-04,370,370,0,370,370,Later,Material ready,1132.2
+449,WK-008436,LOT-01967,Interior Finish / Countertops,CT-302,Laminate surface,Bath,Standard finish,sq ft,2026-12-16,2027-01-10,2027-01-04,16,16,0,16,16,Later,Material ready,780.32
+450,WK-008555,LOT-01996,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2027-01-11,2027-01-11,734,734,0,734,734,Later,Material ready,7398.72
+451,WK-008700,LOT-02030,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2027-01-11,2027-01-11,687,687,0,687,687,Later,Material ready,6986.79
+452,WK-008619,LOT-02010,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2027-01-11,2027-01-11,66,0,0,66,0,Later,Waiting on material,6460.08
+453,WK-008585,LOT-02003,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2027-01-11,2027-01-11,855,855,0,855,855,Later,Material ready,5189.85
+454,WK-008768,LOT-02045,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2027-01-11,2027-01-11,21,8,0,21,8,Later,Partially supplied,3819.9
+455,WK-008740,LOT-02038,Interior Finish / Countertops,CT-301,Quartz surface,Bath,Upgraded finish,sq ft,2026-12-16,2027-01-11,2027-01-11,27,10,0,27,10,Later,Partially supplied,2618.73
+456,WK-008572,LOT-02000,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2027-01-11,2027-01-11,592,592,207,385,385,Later,Material ready,2336.95
+457,WK-008728,LOT-02036,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2027-01-11,2027-01-11,671,268,0,671,268,Later,Partially supplied,2053.26
+458,WK-008620,LOT-02010,Interior Finish / Countertops,CT-302,Laminate surface,Bath,Standard finish,sq ft,2026-12-16,2027-01-11,2027-01-11,30,30,0,30,30,Later,Material ready,1476.3
+459,WK-008589,LOT-02003,Interior Finish / Countertops,CT-301,Quartz surface,Bath,Upgraded finish,sq ft,2026-12-16,2027-01-11,2027-01-11,12,12,0,12,12,Later,Material ready,1174.56
+460,WK-008751,LOT-02041,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2027-01-11,2027-01-11,364,0,0,364,0,Later,Waiting on material,1135.68
+461,WK-008788,LOT-02050,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2027-01-12,2027-01-11,780,312,0,780,312,Later,Partially supplied,4820.4
+462,WK-008392,LOT-01957,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2027-01-12,2027-01-11,18,7,0,18,7,Later,Partially supplied,3244.86
+463,WK-008608,LOT-02008,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2027-01-13,2027-01-11,706,706,0,706,706,Later,Material ready,7307.1
+464,WK-008819,LOT-02057,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2027-01-13,2027-01-11,35,35,0,35,35,Later,Material ready,6309.45
+465,WK-008806,LOT-02054,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2027-01-13,2027-01-11,19,7,0,19,7,Later,Partially supplied,3873.15
+466,WK-008719,LOT-02034,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2027-01-13,2027-01-11,457,0,0,457,0,Later,Waiting on material,2773.99
+467,WK-008701,LOT-02030,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2027-01-13,2027-01-11,716,0,0,716,0,Later,Waiting on material,2212.44
+468,WK-008878,LOT-02071,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2027-01-13,2027-01-11,31,12,10,21,2,Later,Partially supplied,2073.96
+469,WK-008510,LOT-01985,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2027-01-13,2027-01-11,500,500,175,325,325,Later,Material ready,2028.0
+470,WK-008936,LOT-02084,Interior Finish / Countertops,CT-301,Quartz surface,Bath,Upgraded finish,sq ft,2026-12-16,2027-01-13,2027-01-11,16,16,0,16,16,Later,Material ready,1551.84
+471,WK-008606,LOT-02007,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2027-01-14,2027-01-11,64,64,0,64,64,Later,Material ready,6264.32
+472,WK-008493,LOT-01981,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2027-01-14,2027-01-11,590,0,0,590,0,Later,Waiting on material,6000.3
+473,WK-008840,LOT-02062,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2027-01-14,2027-01-11,59,59,0,59,59,Later,Material ready,5931.27
+474,WK-008505,LOT-01984,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2027-01-14,2027-01-11,830,0,0,830,0,Later,Waiting on material,5179.2
+475,WK-008561,LOT-01997,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2027-01-14,2027-01-11,25,10,0,25,10,Later,Partially supplied,4629.0
+476,WK-008442,LOT-01969,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2027-01-14,2027-01-11,409,409,0,409,409,Later,Material ready,4122.72
+477,WK-008865,LOT-02068,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2027-01-14,2027-01-11,20,20,0,20,20,Later,Material ready,4077.0
+478,WK-008431,LOT-01966,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2027-01-14,2027-01-11,56,0,0,56,0,Later,Waiting on material,2731.12
+479,WK-008808,LOT-02054,Interior Finish / Countertops,CT-302,Laminate surface,Bath,Standard finish,sq ft,2026-12-16,2027-01-14,2027-01-11,18,0,0,18,0,Later,Waiting on material,877.86
+480,WK-008799,LOT-02053,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2027-01-15,2027-01-11,542,542,0,542,542,Later,Material ready,5512.14
+481,WK-008647,LOT-02017,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2027-01-15,2027-01-11,30,0,0,30,0,Later,Waiting on material,5505.9
+482,WK-008398,LOT-01958,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2027-01-15,2027-01-11,53,21,0,53,21,Later,Partially supplied,5140.47
+483,WK-008841,LOT-02063,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2027-01-15,2027-01-11,749,299,0,749,299,Later,Partially supplied,4591.37
+484,WK-008338,LOT-01944,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2027-01-15,2027-01-11,21,0,0,21,0,Later,Waiting on material,4280.85
+485,WK-008738,LOT-02038,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2027-01-15,2027-01-11,21,21,0,21,21,Later,Material ready,4280.85
+486,WK-008326,LOT-01941,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2027-01-15,2027-01-11,65,65,22,43,43,Later,Material ready,4208.84
+487,WK-008815,LOT-02056,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2027-01-15,2027-01-11,23,23,0,23,23,Later,Material ready,4183.7
+488,WK-008370,LOT-01952,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2027-01-15,2027-01-11,35,12,12,23,0,Later,Waiting on material,4108.72
+489,WK-008506,LOT-01984,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2027-01-15,2027-01-11,407,162,0,407,162,Later,Partially supplied,2539.68
+490,WK-008491,LOT-01980,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2027-01-15,2027-01-11,37,14,12,25,2,Later,Partially supplied,2469.0
+491,WK-008534,LOT-01991,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2027-01-15,2027-01-11,329,329,0,329,329,Later,Material ready,2052.96
+492,WK-008517,LOT-01987,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2027-01-15,2027-01-11,394,394,137,257,257,Later,Material ready,1588.26
+493,WK-008692,LOT-02028,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2027-01-16,2027-01-11,944,377,0,944,377,Later,Partially supplied,9600.48
+494,WK-008811,LOT-02055,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2027-01-16,2027-01-11,35,0,0,35,0,Later,Waiting on material,7264.95
+495,WK-008434,LOT-01967,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2027-01-16,2027-01-11,34,0,0,34,0,Later,Waiting on material,6930.9
+496,WK-008861,LOT-02067,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2027-01-16,2027-01-11,33,33,0,33,33,Later,Material ready,6849.81
+497,WK-008527,LOT-01989,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2027-01-16,2027-01-11,28,11,0,28,11,Later,Partially supplied,5759.88
+498,WK-008334,LOT-01943,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2027-01-16,2027-01-11,26,26,0,26,26,Later,Material ready,5348.46
+499,WK-008358,LOT-01949,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2027-01-16,2027-01-11,25,10,0,25,10,Later,Partially supplied,5142.75
+500,WK-008667,LOT-02022,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,2027-01-16,2027-01-11,774,774,270,504,504,Later,Material ready,5125.68
+501,WK-008927,LOT-02082,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2027-01-16,2027-01-11,49,19,0,49,19,Later,Partially supplied,4839.24
+502,WK-008690,LOT-02027,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2027-01-16,2027-01-11,52,52,18,34,34,Later,Material ready,3357.84
+503,WK-008645,LOT-02017,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2027-01-16,2027-01-11,373,373,0,373,373,Later,Material ready,2305.14
+504,WK-008609,LOT-02008,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2027-01-16,2027-01-11,632,632,0,632,632,Later,Material ready,1990.8
+505,WK-008440,LOT-01968,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2027-01-16,2027-01-11,61,61,21,40,40,Later,Material ready,1986.4
+506,WK-008359,LOT-01949,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,2027-01-16,2027-01-11,61,61,21,40,40,Later,Material ready,1968.4
+507,WK-008783,LOT-02049,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2027-01-16,2027-01-11,292,292,0,292,292,Later,Material ready,1822.08
+508,WK-008732,LOT-02037,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2027-01-16,2027-01-11,570,199,199,371,0,Later,Waiting on material,1157.52
+509,WK-008631,LOT-02013,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2027-01-17,2027-01-11,35,35,0,35,35,Later,Material ready,7199.85
+510,WK-008905,LOT-02077,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,2027-01-17,2027-01-11,66,66,0,66,66,Later,Material ready,6634.98
+511,WK-008579,LOT-02001,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2027-01-17,2027-01-11,29,29,0,29,29,Later,Material ready,5180.56
+512,WK-008623,LOT-02011,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,2027-01-17,2027-01-11,28,28,9,19,19,Later,Material ready,3908.49
+513,WK-008760,LOT-02043,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,2027-01-17,2027-01-11,21,8,0,21,8,Later,Partially supplied,3819.9
+514,WK-008907,LOT-02078,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2027-01-17,2027-01-11,586,0,0,586,0,Later,Waiting on material,3592.18
+515,WK-008633,LOT-02014,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,2027-01-17,2027-01-11,570,570,0,570,570,Later,Material ready,3431.4
+516,WK-008896,LOT-02075,Interior Finish / Countertops,CT-301,Quartz surface,Bath,Upgraded finish,sq ft,2026-12-16,2027-01-17,2027-01-11,27,0,0,27,0,Later,Waiting on material,2642.76
+517,WK-008649,LOT-02017,Interior Finish / Countertops,CT-301,Quartz surface,Bath,Upgraded finish,sq ft,2026-12-16,2027-01-17,2027-01-11,26,0,0,26,0,Later,Waiting on material,2590.9
+518,WK-008672,LOT-02023,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,2027-01-17,2027-01-11,288,0,0,288,0,Later,Waiting on material,1748.16
+519,WK-008920,LOT-02081,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2027-01-17,2027-01-11,627,627,219,408,408,Later,Material ready,1248.48
+520,WK-008582,LOT-02002,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,2027-01-17,2027-01-11,404,161,0,404,161,Later,Partially supplied,1236.24
+521,WK-008607,LOT-02007,Interior Finish / Countertops,CT-302,Laminate surface,Bath,Standard finish,sq ft,2026-12-16,2027-01-17,2027-01-11,21,21,0,21,21,Later,Material ready,1033.41
+522,WK-008314,LOT-01938,Interior Finish / Countertops,CT-302,Laminate surface,Bath,Standard finish,sq ft,2026-12-16,2027-01-17,2027-01-11,12,12,0,12,12,Later,Material ready,585.24
+523,WK-008778,LOT-02048,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,,,936,936,0,936,936,Needs scheduling,Material ready,9519.12
+524,WK-008702,LOT-02030,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,,,36,14,0,36,14,Needs scheduling,Partially supplied,7405.56
+525,WK-008317,LOT-01939,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,,,32,32,0,32,32,Needs scheduling,Material ready,6582.72
+526,WK-008756,LOT-02042,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,,,36,36,0,36,36,Needs scheduling,Material ready,6489.72
+527,WK-008748,LOT-02040,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,,,35,0,0,35,0,Needs scheduling,Waiting on material,6423.55
+528,WK-008640,LOT-02015,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,,,63,25,0,63,25,Needs scheduling,Partially supplied,6110.37
+529,WK-008637,LOT-02015,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,,,584,584,0,584,584,Needs scheduling,Material ready,5886.72
+530,WK-008375,LOT-01953,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,,,30,30,0,30,30,Needs scheduling,Material ready,5408.1
+531,WK-008710,LOT-02032,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,,,818,818,0,818,818,Needs scheduling,Material ready,5104.32
+532,WK-008419,LOT-01964,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,,,506,0,0,506,0,Needs scheduling,Waiting on material,5100.48
+533,WK-008856,LOT-02066,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,,,797,0,0,797,0,Needs scheduling,Waiting on material,4885.61
+534,WK-008689,LOT-02027,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,,,25,25,0,25,25,Needs scheduling,Material ready,4547.5
+535,WK-008909,LOT-02078,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,,,46,18,0,46,18,Needs scheduling,Partially supplied,4542.96
+536,WK-008588,LOT-02003,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,,,41,0,0,41,0,Needs scheduling,Waiting on material,4013.08
+537,WK-008584,LOT-02002,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,,,41,41,0,41,41,Needs scheduling,Material ready,3976.59
+538,WK-008749,LOT-02040,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,,,39,0,0,39,0,Needs scheduling,Waiting on material,3886.35
+539,WK-008753,LOT-02041,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,,,39,15,0,39,15,Needs scheduling,Partially supplied,3851.64
+540,WK-008752,LOT-02041,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,,,21,0,0,21,0,Needs scheduling,Waiting on material,3819.9
+541,WK-008679,LOT-02025,Floor Finishes / Flooring,FL-101,Engineered oak,Main level,Upgraded finish,sq ft,2026-12-16,,,377,377,0,377,377,Needs scheduling,Material ready,3800.16
+542,WK-008553,LOT-01995,Interior Finish / Cabinets,CB-201,Painted shaker,Kitchen,Upgraded finish,linear ft,2026-12-16,,,18,7,0,18,7,Needs scheduling,Partially supplied,3702.78
+543,WK-008863,LOT-02068,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,,,831,290,290,541,0,Needs scheduling,Waiting on material,3256.82
+544,WK-008928,LOT-02083,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,,,538,0,0,538,0,Needs scheduling,Waiting on material,3238.76
+545,WK-008716,LOT-02033,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,,,18,0,0,18,0,Needs scheduling,Waiting on material,3215.52
+546,WK-008642,LOT-02016,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,,,527,527,0,527,527,Needs scheduling,Material ready,3172.54
+547,WK-008611,LOT-02008,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,,,62,24,0,62,24,Needs scheduling,Partially supplied,3106.2
+548,WK-008385,LOT-01955,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,,,62,0,0,62,0,Needs scheduling,Waiting on material,3051.02
+549,WK-008913,LOT-02079,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,,,31,31,0,31,31,Needs scheduling,Material ready,3034.28
+550,WK-008309,LOT-01937,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,,,59,59,0,59,59,Needs scheduling,Material ready,2903.39
+551,WK-008384,LOT-01955,Interior Finish / Cabinets,CB-202,Wood slab,Kitchen,Standard finish,linear ft,2026-12-16,,,16,0,0,16,0,Needs scheduling,Waiting on material,2884.32
+552,WK-008543,LOT-01993,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,,,476,476,0,476,476,Needs scheduling,Material ready,2865.52
+553,WK-008711,LOT-02032,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,,,453,453,0,453,453,Needs scheduling,Material ready,2826.72
+554,WK-008463,LOT-01974,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,,,464,464,0,464,464,Needs scheduling,Material ready,2816.48
+555,WK-008860,LOT-02067,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,,,425,0,0,425,0,Needs scheduling,Waiting on material,2605.25
+556,WK-008852,LOT-02065,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,,,743,297,0,743,297,Needs scheduling,Partially supplied,2340.45
+557,WK-008581,LOT-02002,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Main level,Standard finish,sq ft,2026-12-16,,,388,0,0,388,0,Needs scheduling,Waiting on material,2335.76
+558,WK-008448,LOT-01970,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,,,376,376,0,376,376,Needs scheduling,Material ready,2263.52
+559,WK-008739,LOT-02038,Interior Finish / Countertops,CT-301,Quartz surface,Kitchen,Upgraded finish,sq ft,2026-12-16,,,34,11,11,23,0,Needs scheduling,Waiting on material,2230.77
+560,WK-008773,LOT-02046,Interior Finish / Countertops,CT-302,Laminate surface,Kitchen,Standard finish,sq ft,2026-12-16,,,40,40,0,40,40,Needs scheduling,Material ready,2022.0
+561,WK-008903,LOT-02077,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,,,629,629,0,629,629,Needs scheduling,Material ready,1993.93
+562,WK-008834,LOT-02061,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,,,285,285,0,285,285,Needs scheduling,Material ready,1747.05
+563,WK-008305,LOT-01936,Interior Finish / Countertops,CT-301,Quartz surface,Bath,Upgraded finish,sq ft,2026-12-16,,,18,0,0,18,0,Needs scheduling,Waiting on material,1745.82
+564,WK-008755,LOT-02042,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,,,777,271,271,506,0,Needs scheduling,Waiting on material,1563.54
+565,WK-008737,LOT-02038,Floor Finishes / Flooring,FL-102,Luxury vinyl plank,Upper level,Standard finish,sq ft,2026-12-16,,,270,94,94,176,0,Needs scheduling,Waiting on material,1059.52
+566,WK-008569,LOT-01999,Floor Finishes / Flooring,FL-103,Carpet,Upper level,Standard finish,sq ft,2026-12-16,,,248,248,0,248,248,Needs scheduling,Material ready,773.76

@@ -1,0 +1,13 @@
+Operations & Backlog | Expected Power BI card values
+
+Use no filters unless a year is named.
+Dim lot rows: 2,195
+Planned lots: 110
+Planned estimate: $1,876,959.73
+Scheduled open items: 522
+Needs scheduling: 44
+Scheduled material gaps: 283
+Settled lots: 1,935
+2025 estimated spend: $8,663,393.08
+2025 posted spend: $8,984,186.76
+2025 cost variance: $320,793.68

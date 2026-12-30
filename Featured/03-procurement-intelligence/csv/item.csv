@@ -1,0 +1,19 @@
+item_id,item_name,category,uom
+I01,Fasteners grade 1,Fasteners,box
+I02,Fasteners grade 2,Fasteners,box
+I03,Fasteners grade 3,Fasteners,box
+I04,Fasteners grade 4,Fasteners,box
+I05,Fasteners grade 5,Fasteners,box
+I06,Fasteners grade 6,Fasteners,box
+I07,Panels grade 1,Panels,each
+I08,Panels grade 2,Panels,each
+I09,Panels grade 3,Panels,each
+I10,Panels grade 4,Panels,each
+I11,Panels grade 5,Panels,each
+I12,Panels grade 6,Panels,each
+I13,Trim grade 1,Trim,each
+I14,Trim grade 2,Trim,each
+I15,Trim grade 3,Trim,each
+I16,Trim grade 4,Trim,each
+I17,Trim grade 5,Trim,each
+I18,Trim grade 6,Trim,each

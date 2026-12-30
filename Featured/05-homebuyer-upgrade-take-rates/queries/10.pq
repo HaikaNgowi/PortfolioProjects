@@ -1,0 +1,27 @@
+let
+ Source=#"Current Options",
+ SalesJoin=Table.NestedJoin(Source,{"LotID"},#"Sales Eligible",{"LotID"},"Sales",JoinKind.Inner),
+ Sales=Table.ExpandTableColumn(SalesJoin,"Sales",{"RatificationDate","Operation","Region","Division","CommunityKey","Community","Brand"}),
+ RuleJoin=Table.NestedJoin(Sales,{"OptionCode"},Rules,{"OptionCode"},"Rule",JoinKind.Inner),
+ Classified=Table.ExpandTableColumn(RuleJoin,"Rule",{"Type","UpgradeClass","PaidUpgrade"}),
+ ModelJoin=Table.NestedJoin(Classified,{"CommunityKey","Area","OptionCode"},ClassifiedModelData,{"CommunityKey","Area","OptionCode"},"Model",JoinKind.LeftOuter),
+ Model=Table.ReplaceValue(Table.ExpandTableColumn(ModelJoin,"Model",{"ModelMatch"}),null,"N",Replacer.ReplaceValue,{"ModelMatch"}),
+ ColorJoin=Table.NestedJoin(Model,{"OptionCode"},Color,{"OptionCode"},"Color Lookup",JoinKind.LeftOuter),
+ WithColor=Table.ReplaceValue(Table.ExpandTableColumn(ColorJoin,"Color Lookup",{"Color"}),null,"",Replacer.ReplaceValue,{"Color"}),
+ CTJoin=Table.NestedJoin(WithColor,{"LotID"},CounterTops,{"LotID"},"CT",JoinKind.LeftOuter),
+ WithCT=Table.ExpandTableColumn(CTJoin,"CT",{"OptionDescription"},{"CounterTop"}),
+ // Deterministic row IDs and per-lot/category first rows prevent duplicate upgrade counts.
+ Sorted=Table.Buffer(Table.Sort(WithCT,{{"LotID",Order.Ascending},{"Type",Order.Ascending},{"Area",Order.Ascending},{"ChoiceID",Order.Ascending}})),
+ Indexed=Table.Buffer(Table.AddIndexColumn(Sorted,"RowID",1,1,Int64.Type)),
+ FirstType=Table.Group(Indexed,{"LotID","Type"},{{"FirstTypeRowID",each List.Min([RowID]),Int64.Type},{"AnyTypeUpgrade",each List.Max([PaidUpgrade]),Int64.Type}}),
+ FirstClass=Table.Group(Indexed,{"LotID","Type","UpgradeClass"},{{"FirstClassRowID",each List.Min([RowID]),Int64.Type}}),
+ TypeJoin=Table.NestedJoin(Indexed,{"LotID","Type"},FirstType,{"LotID","Type"},"TypeAudit",JoinKind.LeftOuter),
+ TypeExpand=Table.ExpandTableColumn(TypeJoin,"TypeAudit",{"FirstTypeRowID","AnyTypeUpgrade"}),
+ ClassJoin=Table.NestedJoin(TypeExpand,{"LotID","Type","UpgradeClass"},FirstClass,{"LotID","Type","UpgradeClass"},"ClassAudit",JoinKind.LeftOuter),
+ ClassExpand=Table.ExpandTableColumn(ClassJoin,"ClassAudit",{"FirstClassRowID"}),
+ DI=Table.AddColumn(ClassExpand,"DIFlag",each 1,Int64.Type),
+ Upgrade=Table.AddColumn(DI,"UpgradeFlag",each if [RowID]=[FirstTypeRowID] and [AnyTypeUpgrade]=1 then 1 else 0,Int64.Type),
+ FlagNames={{"Granite","GraniteFlag"},{"Quartz","QuartzFlag"},{"LVP","LVPFlag"},{"Cabinet","CabinetFlag"},{"No C-TOP","NoCTOPFlag"},{"Tile","TileFlag"}},
+ Flags=List.Accumulate(FlagNames,Upgrade,(state,pair)=>Table.AddColumn(state,pair{1},(row)=>if row[RowID]=row[FirstClassRowID] and row[PaidUpgrade]=1 and row[UpgradeClass]=pair{0} then 1 else 0,Int64.Type)),
+ Clean=Table.RemoveColumns(Flags,{"RowID","FirstTypeRowID","FirstClassRowID","AnyTypeUpgrade"})
+in Clean

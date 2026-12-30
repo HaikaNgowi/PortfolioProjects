@@ -1,0 +1,91 @@
+// Business DAX extracted verbatim from the final Power BI model.
+// Measure formulas below are separate definitions, not one DAX query.
+
+// Measure home table: fact_planned_demand
+Planned Lots =
+DISTINCTCOUNT(fact_planned_demand[lot_id])
+
+// Measure home table: fact_planned_demand
+Planned Estimate =
+SUM(fact_planned_demand[planned_estimate])
+
+// Measure home table: fact_install_readiness
+Scheduled Open Items =
+CALCULATE(
+    COUNTROWS(fact_install_readiness),
+    NOT ISBLANK(fact_install_readiness[scheduled_date])
+)
+
+// Measure home table: fact_install_readiness
+Needs Scheduling =
+CALCULATE(
+    COUNTROWS(fact_install_readiness),
+    fact_install_readiness[due_status] = "Needs scheduling"
+)
+
+// Measure home table: fact_install_readiness
+Scheduled Material Gaps =
+CALCULATE(
+    [Scheduled Open Items],
+    fact_install_readiness[material_status]
+        IN {"Waiting on material", "Partially supplied"}
+)
+
+// Measure home table: fact_settled_cost
+Estimated Spend =
+SUM(fact_settled_cost[estimated_spend])
+
+// Measure home table: fact_settled_cost
+Posted Spend =
+SUM(fact_settled_cost[posted_spend])
+
+// Measure home table: fact_settled_cost
+Cost Variance =
+[Posted Spend] - [Estimated Spend]
+
+// Measure home table: fact_price_scenarios
+Current Material Cost =
+IF(
+    HASONEVALUE(fact_price_scenarios[scenario]),
+    SUM(fact_price_scenarios[baseline_cost])
+)
+
+// Measure home table: fact_price_scenarios
+Scenario Material Cost =
+IF(
+    HASONEVALUE(fact_price_scenarios[scenario]),
+    SUM(fact_price_scenarios[scenario_cost])
+)
+
+// Measure home table: fact_price_scenarios
+Forecast Savings =
+IF(
+    HASONEVALUE(fact_price_scenarios[scenario]),
+    [Current Material Cost] - [Scenario Material Cost]
+)
+
+// Measure home table: fact_price_scenarios
+Trial Price Savings =
+VAR Trial = SELECTEDVALUE('Trial Price'[Value])
+RETURN
+    IF(
+        SELECTEDVALUE(fact_price_scenarios[sku]) = "FL-102"
+            && HASONEVALUE(dim_lot[region])
+            && NOT ISBLANK(Trial),
+        CALCULATE(
+            SUMX(
+                FILTER(
+                    fact_price_scenarios,
+                    fact_price_scenarios[forecast_order_date] >= fact_price_scenarios[effective_on]
+                ),
+                (fact_price_scenarios[current_unit_cost] - Trial)
+                    * fact_price_scenarios[forecast_qty]
+            ),
+            REMOVEFILTERS(fact_price_scenarios[scenario]),
+            fact_price_scenarios[scenario_id] = 1
+        )
+    )
+
+// Calculated table
+Trial Price =
+GENERATESERIES(0.00, 9.99, 0.01)

@@ -1,0 +1,3 @@
+let Source=#"Lot Type Audit", Grouped=Table.Group(Source,{"Brand","Type"},{{"EligibleLots",each Table.RowCount(_),Int64.Type},{"UpgradeLots",each List.Sum([Upgrade]),Int64.Type},{"GraniteLots",each List.Sum([Granite]),Int64.Type},{"QuartzLots",each List.Sum([Quartz]),Int64.Type},{"LVPLots",each List.Sum([LVP]),Int64.Type},{"CabinetLots",each List.Sum([Cabinet]),Int64.Type},{"NoCTOPLots",each List.Sum([NoCTOP]),Int64.Type},{"TileLots",each List.Sum([Tile]),Int64.Type}}),
+ Rates=List.Accumulate({"Upgrade","Granite","Quartz","LVP","Cabinet","NoCTOP","Tile"},Grouped,(state,c)=>Table.AddColumn(state,c&"Rate",each if [EligibleLots]=0 then null else Record.Field(_,c&"Lots")/[EligibleLots],Percentage.Type))
+in Rates

@@ -1,0 +1,17 @@
+16 pricing checks passed
+PASS  Raw database relations valid
+PASS  All seven SKUs awarded in each of the three regions
+PASS  Supplier varies for a single part across regions
+PASS  Three current regional unit costs for the negotiated SKU
+PASS  No overlapping award price intervals
+PASS  One complete forecast row per scenario and work option
+PASS  Forecast only uses not-started lots
+PASS  No scenario price applied before its effective date
+PASS  Untargeted parts unchanged
+PASS  Baseline always has zero savings
+PASS  A region with no quote keeps incumbent and exposes coverage gap
+PASS  Full switch uses higher quote in Midwest
+PASS  Selective switch retains cheaper incumbent in Midwest
+PASS  Savings match same-volume cost difference
+PASS  Price choice reconciles to independent regional assumptions
+PASS  Both export keys match the existing model

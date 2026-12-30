@@ -1,0 +1,15 @@
+family,category,sku,description,base_price,proposal_rate,benchmark_id,evidence
+HVAC,Air conditioning,AC-25,2.5-ton unitary AC,2100,0.08,PCU333415333415E,Product
+HVAC,Air conditioning,AC-35,3.5-ton unitary AC,2850,0.08,PCU333415333415E,Product
+HVAC,Heating,FUR-60,60k BTU furnace,850,0.06,PCU333415333415C,Category
+HVAC,Heating,FUR-80,80k BTU furnace,1150,0.07,PCU333415333415C,Category
+HVAC,Ventilation,VENT-80,80 CFM exhaust fan,85,0.05,WPU11470145,Proxy
+HVAC,Ventilation,VENT-110,110 CFM exhaust fan,125,0.06,WPU11470145,Proxy
+HVAC,Thermostats,THERM-B,Programmable thermostat,65,0.07,WPU1181,Proxy
+HVAC,Thermostats,THERM-S,Connected thermostat,155,0.08,WPU1181,Proxy
+Windows & doors,Metal windows,WIN-3030,30x30 aluminum window,250,0.05,WPU107103,Product
+Windows & doors,Metal windows,WIN-3648,36x48 aluminum window,425,0.06,WPU107103,Product
+Windows & doors,Window screens,WS-3030,30x30 metal-framed insect screen,36,0.09,PCU3323213323219,Estimated
+Windows & doors,Window screens,WS-3648,36x48 metal-framed insect screen,52,0.09,PCU3323213323219,Estimated
+Windows & doors,Door screens,DS-3080,30x80 metal-framed screen door,110,0.08,PCU3323213323219,Estimated
+Windows & doors,Door screens,DS-3680,36x80 metal-framed screen door,155,0.08,PCU3323213323219,Estimated

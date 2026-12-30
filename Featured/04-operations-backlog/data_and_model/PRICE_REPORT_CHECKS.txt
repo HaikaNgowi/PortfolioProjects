@@ -1,0 +1,6 @@
+Synthetic pricing scenario check: FL-102, 90-day forecast. Positive savings = lower modeled cost.
+Keep current terms: 55,257 sq ft | current terms $188,875.70 | scenario $188,875.70 | savings $0.00
+Incumbent price proposals: 55,257 sq ft | current terms $188,875.70 | scenario $190,088.89 | savings $-1,213.19
+Clear Glen: all modeled regions: 55,257 sq ft | current terms $188,875.70 | scenario $184,458.78 | savings $4,416.92
+Clear Glen: lower-cost regions only: 55,257 sq ft | current terms $188,875.70 | scenario $180,971.01 | savings $7,904.69
+Oakwater: quoted region only: 55,257 sq ft | current terms $188,875.70 | scenario $182,158.64 | savings $6,717.06

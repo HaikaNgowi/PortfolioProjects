@@ -1,0 +1,8 @@
+family,category,evidence,matched,baseline,quote_increment,reference_increment,gap,market_rate,weighted_quote,action
+HVAC,Air conditioning,Product,True,7173711.0,573896.88,220942.19427641627,352954.68572358374,0.030798870246712795,0.08,Review against published category index
+HVAC,Heating,Category,True,2861820.96,190403.84600000002,197939.31762015616,-7535.471620156139,0.06916551398105497,0.06653241018962976,Review against published category index
+HVAC,Thermostats,Proxy,False,345831.54,26824.978000000003,17488.310741090077,9336.667258909925,0.050568871598842824,0.07756660367067736,Validate broader proxy and supplier costs
+HVAC,Ventilation,Proxy,False,299400.81,16933.3307,13296.147200534664,3637.1834994653345,0.044409189141922045,0.05655739775720713,Validate broader proxy and supplier costs
+Windows & doors,Door screens,Estimated,False,777240.16,62179.2128,113860.15703443205,-51680.944234432056,0.14649288970661534,0.08,Request actual screen pricing evidence
+Windows & doors,Metal windows,Product,True,1950757.9,111067.719,351748.3947748973,-240680.67577489733,0.1803137102635326,0.05693567561612848,Review against published category index
+Windows & doors,Window screens,Estimated,False,258894.56,23300.5104,37926.21222372271,-14625.70182372271,0.14649288970661534,0.09,Request actual screen pricing evidence

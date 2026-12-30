@@ -1,0 +1,35 @@
+27 checks passed
+PASS  SQLite integrity
+PASS  Foreign keys
+PASS  Lot count
+PASS  Full settlement years plus current partial year
+PASS  Regions
+PASS  States
+PASS  Markets
+PASS  Market types
+PASS  Communities
+PASS  Current plans cover 110 non-started lots
+PASS  No snapshots or started lots in planned demand
+PASS  No overlap between planning and open installation lots
+PASS  Install events do not exceed recorded delivered quantity
+PASS  Open install output matches eligible underlying work IDs
+PASS  Partial deliveries match sum of source events
+PASS  Work ID does not multiply at joins
+PASS  Delivery does not imply installation
+PASS  Unscheduled work has no calendar week
+PASS  Schedule-week dates are Monday
+PASS  Posted amount ties to ledger, including credits
+PASS  Estimate ties to started estimates for settled lots
+PASS  Unallocated postings preserved
+PASS  Variance adds up
+PASS  All report scope keys resolve
+PASS  All report lot keys resolve
+PASS  Synthetic market stress case is visible
+PASS  2025 Southeast cabinet material variance is positive
+
+CSV rows (excluding headers):
+dim_lot: 2,195
+dim_scope: 5
+fact_planned_demand: 467
+fact_install_readiness: 566
+fact_settled_cost: 11,910

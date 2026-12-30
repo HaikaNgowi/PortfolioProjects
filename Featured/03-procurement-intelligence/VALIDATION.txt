@@ -1,0 +1,55 @@
+PASS SQLite integrity
+PASS foreign keys
+PASS all 60 months from Jan 2021 through Dec 2025
+PASS every reporting month has orders and receipts
+PASS no receipt before order
+PASS receipt quantities never exceed ordered units
+PASS receipt fact preserves receipt count and spend
+PASS delivery month grain is one row per due order line
+PASS open due lines fail original OTIF
+PASS split or revised promises change outcomes without adding lines
+PASS post-cutoff revisions never used
+PASS missing and overlapping contracts flagged without variance
+PASS all monthly and year-over-year bridge groups reconcile
+PASS ranking grid has all months and suppliers
+PASS low-sample supplier is not delivery or price ranked
+PASS Alder delivery decline detectable
+PASS Cedar is first for above-contract exposure rate in final month
+PASS Alder is first for spend exposure in final month
+PASS monthly scorecard spend ties to June 2025 source receipts
+PASS supplier CSV rows and columns match DB
+PASS item CSV rows and columns match DB
+PASS po_line CSV rows and columns match DB
+PASS receipt CSV rows and columns match DB
+PASS promise_revision CSV rows and columns match DB
+PASS contract_price CSV rows and columns match DB
+PASS reporting_period CSV rows and columns match DB
+PASS comparison CSV rows and columns match DB
+PASS calendar_day CSV rows and columns match DB
+PASS receipt_fact CSV rows and columns match DB
+PASS delivery_line_month CSV rows and columns match DB
+PASS contract_fact CSV rows and columns match DB
+PASS spend_bridge CSV rows and columns match DB
+PASS supplier_monthly_scorecard CSV rows and columns match DB
+PASS supplier_rankings CSV rows and columns match DB
+SQLite 3.55.0
+Source order lines incl. edge dates: 26103
+Order lines placed in 2021–2025: 25946
+Receipt events received in 2021–2025: 33111
+Alder 3-month OTIF (Dec 2023, Mar 2024): [('2023-12', 83.0), ('2024-03', 40.8)]
+December 2025 ranked outputs (supplier, delivery, price, spend, OTIF, premium ratio):
+('Alder Reach Supply', 1, 9, 1, 42.0, 0.5)
+('Blue Mill Distribution', 11, 5, 2, 92.3, 0.5)
+('Cedar Span Components', 10, 1, 3, 91.0, 12.4)
+('Driftwood Trade Co.', 9, 8, 6, 90.9, 0.5)
+('Elm Basin Industrial', 8, 7, 7, 89.8, 0.5)
+('Fieldstone Sourceworks', 6, 4, 5, 85.5, 0.6)
+('Granite Vale Supply', 7, 2, 4, 88.9, 0.6)
+('Harbor Finch Materials', 4, 11, 8, 82.7, 0.3)
+('Iron Fern Distribution', 2, 3, 9, 80.4, 0.6)
+('Juniper Trace Supply', 5, 6, 10, 83.1, 0.5)
+('Kestrel Ridge Components', 3, 10, 11, 81.8, 0.3)
+('Larkspur Specialty', None, None, 12, 75.0, 0.7)
+Source fingerprint: 0a7890e9f63b4d723d66c17c401a0a9d52046eacee5b2767a99ae68fef6215a3
+
+PASS independently rebuilt source tables matched the delivered source fingerprint.

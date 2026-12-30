@@ -1,0 +1,5 @@
+Baseline: SCAN po_line; USE TEMP B-TREE FOR ORDER BY
+Indexed: SEARCH po_line USING INDEX idx_po_supplier_order (supplier_id=? AND ordered_on>? AND ordered_on<?); USE TEMP B-TREE FOR LAST TERM OF ORDER BY
+Identical rows: 79
+In-memory SQLite median across 80 runs: 1.085 ms without index, 0.058 ms with index.
+One machine and query; this does not predict SQL Server or BI refresh performance.

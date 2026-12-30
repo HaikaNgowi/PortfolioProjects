@@ -1,0 +1,1 @@
+let Source=MainData1, Grouped=Table.Group(Source,{"Brand","Type"},{{"TotalSelections",each Table.RowCount(_),Int64.Type},{"EligibleLots",each List.Count(List.Distinct([LotID])),Int64.Type}}) in Grouped

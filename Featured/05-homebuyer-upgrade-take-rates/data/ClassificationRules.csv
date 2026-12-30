@@ -1,0 +1,23 @@
+OptionCode,Type,UpgradeClass,PaidUpgrade
+OPT-01-STD,Cabinet,Standard,0
+OPT-01-UP1,Cabinet,Cabinet,1
+OPT-01-UP2,Cabinet,Cabinet,1
+OPT-02-STD,Cabinet,Standard,0
+OPT-02-UP1,Cabinet,Cabinet,1
+OPT-02-UP2,Cabinet,Cabinet,1
+OPT-03-STD,Cabinet,Standard,0
+OPT-03-UP1,Cabinet,Cabinet,1
+OPT-03-UP2,Cabinet,Cabinet,1
+OPT-04-STD,Flooring,Standard,0
+OPT-04-UP1,Flooring,LVP,1
+OPT-04-UP2,Flooring,LVP,1
+OPT-05-STD,Countertop,Standard,0
+OPT-05-UP1,Countertop,Granite,1
+OPT-05-UP2,Countertop,Quartz,1
+OPT-05-UP3,Countertop,No C-TOP,1
+OPT-06-STD,Tile,Standard,0
+OPT-06-UP1,Tile,Tile,1
+OPT-06-UP2,Tile,Tile,1
+OPT-07-STD,Palette,Standard,0
+OPT-07-UP1,Palette,Other,1
+OPT-07-UP2,Palette,Other,1

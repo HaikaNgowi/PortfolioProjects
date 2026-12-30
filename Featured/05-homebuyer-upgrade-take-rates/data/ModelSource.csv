@@ -1,0 +1,281 @@
+CommunityKey,Area,OptionCode
+D11-C01,Kitchen cabinets,OPT-01-UP1
+D11-C01,Owners bath cabinets,OPT-02-UP2
+D11-C01,Secondary bath cabinets,OPT-03-UP1
+D11-C01,Main level flooring,OPT-04-UP2
+D11-C01,Kitchen countertop,OPT-05-UP2
+D11-C01,Bath tile,OPT-06-UP1
+D11-C01,Design palette,OPT-07-STD
+D11-C02,Kitchen cabinets,OPT-01-UP2
+D11-C02,Owners bath cabinets,OPT-02-STD
+D11-C02,Secondary bath cabinets,OPT-03-UP2
+D11-C02,Main level flooring,OPT-04-UP2
+D11-C02,Kitchen countertop,OPT-05-UP1
+D11-C02,Bath tile,OPT-06-STD
+D11-C02,Design palette,OPT-07-STD
+D11-C03,Kitchen cabinets,OPT-01-UP2
+D11-C03,Owners bath cabinets,OPT-02-UP1
+D11-C03,Secondary bath cabinets,OPT-03-STD
+D11-C03,Main level flooring,OPT-04-STD
+D11-C03,Kitchen countertop,OPT-05-UP1
+D11-C03,Bath tile,OPT-06-STD
+D11-C03,Design palette,OPT-07-UP2
+D11-C04,Kitchen cabinets,OPT-01-UP1
+D11-C04,Owners bath cabinets,OPT-02-UP2
+D11-C04,Secondary bath cabinets,OPT-03-UP1
+D11-C04,Main level flooring,OPT-04-UP2
+D11-C04,Kitchen countertop,OPT-05-UP3
+D11-C04,Bath tile,OPT-06-STD
+D11-C04,Design palette,OPT-07-UP1
+D11-C05,Kitchen cabinets,OPT-01-UP1
+D11-C05,Owners bath cabinets,OPT-02-UP2
+D11-C05,Secondary bath cabinets,OPT-03-STD
+D11-C05,Main level flooring,OPT-04-UP2
+D11-C05,Kitchen countertop,OPT-05-UP2
+D11-C05,Bath tile,OPT-06-STD
+D11-C05,Design palette,OPT-07-STD
+D12-C06,Kitchen cabinets,OPT-01-STD
+D12-C06,Owners bath cabinets,OPT-02-STD
+D12-C06,Secondary bath cabinets,OPT-03-UP1
+D12-C06,Main level flooring,OPT-04-STD
+D12-C06,Kitchen countertop,OPT-05-UP2
+D12-C06,Bath tile,OPT-06-UP1
+D12-C06,Design palette,OPT-07-UP1
+D12-C07,Kitchen cabinets,OPT-01-STD
+D12-C07,Owners bath cabinets,OPT-02-UP2
+D12-C07,Secondary bath cabinets,OPT-03-STD
+D12-C07,Main level flooring,OPT-04-UP1
+D12-C07,Kitchen countertop,OPT-05-UP1
+D12-C07,Bath tile,OPT-06-STD
+D12-C07,Design palette,OPT-07-STD
+D12-C08,Kitchen cabinets,OPT-01-UP2
+D12-C08,Owners bath cabinets,OPT-02-UP2
+D12-C08,Secondary bath cabinets,OPT-03-UP2
+D12-C08,Main level flooring,OPT-04-UP2
+D12-C08,Kitchen countertop,OPT-05-STD
+D12-C08,Bath tile,OPT-06-STD
+D12-C08,Design palette,OPT-07-UP2
+D12-C09,Kitchen cabinets,OPT-01-UP2
+D12-C09,Owners bath cabinets,OPT-02-UP1
+D12-C09,Secondary bath cabinets,OPT-03-STD
+D12-C09,Main level flooring,OPT-04-UP1
+D12-C09,Kitchen countertop,OPT-05-UP1
+D12-C09,Bath tile,OPT-06-UP2
+D12-C09,Design palette,OPT-07-UP1
+D12-C10,Kitchen cabinets,OPT-01-UP1
+D12-C10,Owners bath cabinets,OPT-02-UP1
+D12-C10,Secondary bath cabinets,OPT-03-UP2
+D12-C10,Main level flooring,OPT-04-UP1
+D12-C10,Kitchen countertop,OPT-05-UP2
+D12-C10,Bath tile,OPT-06-UP1
+D12-C10,Design palette,OPT-07-UP1
+D21-C01,Kitchen cabinets,OPT-01-STD
+D21-C01,Owners bath cabinets,OPT-02-STD
+D21-C01,Secondary bath cabinets,OPT-03-STD
+D21-C01,Main level flooring,OPT-04-UP2
+D21-C01,Kitchen countertop,OPT-05-UP3
+D21-C01,Bath tile,OPT-06-STD
+D21-C01,Design palette,OPT-07-UP1
+D21-C02,Kitchen cabinets,OPT-01-UP2
+D21-C02,Owners bath cabinets,OPT-02-UP2
+D21-C02,Secondary bath cabinets,OPT-03-UP2
+D21-C02,Main level flooring,OPT-04-UP2
+D21-C02,Kitchen countertop,OPT-05-UP1
+D21-C02,Bath tile,OPT-06-UP2
+D21-C02,Design palette,OPT-07-UP2
+D21-C03,Kitchen cabinets,OPT-01-UP2
+D21-C03,Owners bath cabinets,OPT-02-UP2
+D21-C03,Secondary bath cabinets,OPT-03-STD
+D21-C03,Main level flooring,OPT-04-STD
+D21-C03,Kitchen countertop,OPT-05-UP1
+D21-C03,Bath tile,OPT-06-UP2
+D21-C03,Design palette,OPT-07-UP1
+D21-C04,Kitchen cabinets,OPT-01-UP1
+D21-C04,Owners bath cabinets,OPT-02-UP2
+D21-C04,Secondary bath cabinets,OPT-03-UP1
+D21-C04,Main level flooring,OPT-04-STD
+D21-C04,Kitchen countertop,OPT-05-STD
+D21-C04,Bath tile,OPT-06-STD
+D21-C04,Design palette,OPT-07-STD
+D21-C05,Kitchen cabinets,OPT-01-UP1
+D21-C05,Owners bath cabinets,OPT-02-UP1
+D21-C05,Secondary bath cabinets,OPT-03-STD
+D21-C05,Main level flooring,OPT-04-UP2
+D21-C05,Kitchen countertop,OPT-05-STD
+D21-C05,Bath tile,OPT-06-UP2
+D21-C05,Design palette,OPT-07-UP2
+D22-C06,Kitchen cabinets,OPT-01-UP1
+D22-C06,Owners bath cabinets,OPT-02-STD
+D22-C06,Secondary bath cabinets,OPT-03-UP2
+D22-C06,Main level flooring,OPT-04-UP2
+D22-C06,Kitchen countertop,OPT-05-STD
+D22-C06,Bath tile,OPT-06-UP1
+D22-C06,Design palette,OPT-07-UP1
+D22-C07,Kitchen cabinets,OPT-01-UP1
+D22-C07,Owners bath cabinets,OPT-02-UP2
+D22-C07,Secondary bath cabinets,OPT-03-STD
+D22-C07,Main level flooring,OPT-04-STD
+D22-C07,Kitchen countertop,OPT-05-UP1
+D22-C07,Bath tile,OPT-06-UP2
+D22-C07,Design palette,OPT-07-STD
+D22-C08,Kitchen cabinets,OPT-01-UP1
+D22-C08,Owners bath cabinets,OPT-02-UP2
+D22-C08,Secondary bath cabinets,OPT-03-UP1
+D22-C08,Main level flooring,OPT-04-STD
+D22-C08,Kitchen countertop,OPT-05-UP2
+D22-C08,Bath tile,OPT-06-STD
+D22-C08,Design palette,OPT-07-UP1
+D22-C09,Kitchen cabinets,OPT-01-STD
+D22-C09,Owners bath cabinets,OPT-02-UP1
+D22-C09,Secondary bath cabinets,OPT-03-STD
+D22-C09,Main level flooring,OPT-04-STD
+D22-C09,Kitchen countertop,OPT-05-UP3
+D22-C09,Bath tile,OPT-06-STD
+D22-C09,Design palette,OPT-07-UP1
+D22-C10,Kitchen cabinets,OPT-01-STD
+D22-C10,Owners bath cabinets,OPT-02-UP2
+D22-C10,Secondary bath cabinets,OPT-03-UP2
+D22-C10,Main level flooring,OPT-04-UP1
+D22-C10,Kitchen countertop,OPT-05-STD
+D22-C10,Bath tile,OPT-06-UP1
+D22-C10,Design palette,OPT-07-STD
+D31-C01,Kitchen cabinets,OPT-01-UP2
+D31-C01,Owners bath cabinets,OPT-02-UP1
+D31-C01,Secondary bath cabinets,OPT-03-STD
+D31-C01,Main level flooring,OPT-04-STD
+D31-C01,Kitchen countertop,OPT-05-UP2
+D31-C01,Bath tile,OPT-06-STD
+D31-C01,Design palette,OPT-07-UP1
+D31-C02,Kitchen cabinets,OPT-01-UP1
+D31-C02,Owners bath cabinets,OPT-02-UP2
+D31-C02,Secondary bath cabinets,OPT-03-UP1
+D31-C02,Main level flooring,OPT-04-UP1
+D31-C02,Kitchen countertop,OPT-05-UP1
+D31-C02,Bath tile,OPT-06-UP2
+D31-C02,Design palette,OPT-07-UP2
+D31-C03,Kitchen cabinets,OPT-01-STD
+D31-C03,Owners bath cabinets,OPT-02-UP2
+D31-C03,Secondary bath cabinets,OPT-03-STD
+D31-C03,Main level flooring,OPT-04-UP1
+D31-C03,Kitchen countertop,OPT-05-UP1
+D31-C03,Bath tile,OPT-06-UP2
+D31-C03,Design palette,OPT-07-STD
+D31-C04,Kitchen cabinets,OPT-01-UP2
+D31-C04,Owners bath cabinets,OPT-02-UP1
+D31-C04,Secondary bath cabinets,OPT-03-UP2
+D31-C04,Main level flooring,OPT-04-STD
+D31-C04,Kitchen countertop,OPT-05-UP3
+D31-C04,Bath tile,OPT-06-UP1
+D31-C04,Design palette,OPT-07-UP2
+D31-C05,Kitchen cabinets,OPT-01-STD
+D31-C05,Owners bath cabinets,OPT-02-STD
+D31-C05,Secondary bath cabinets,OPT-03-STD
+D31-C05,Main level flooring,OPT-04-STD
+D31-C05,Kitchen countertop,OPT-05-UP3
+D31-C05,Bath tile,OPT-06-STD
+D31-C05,Design palette,OPT-07-STD
+D32-C06,Kitchen cabinets,OPT-01-UP2
+D32-C06,Owners bath cabinets,OPT-02-UP1
+D32-C06,Secondary bath cabinets,OPT-03-STD
+D32-C06,Main level flooring,OPT-04-STD
+D32-C06,Kitchen countertop,OPT-05-STD
+D32-C06,Bath tile,OPT-06-UP2
+D32-C06,Design palette,OPT-07-UP1
+D32-C07,Kitchen cabinets,OPT-01-UP1
+D32-C07,Owners bath cabinets,OPT-02-UP2
+D32-C07,Secondary bath cabinets,OPT-03-UP1
+D32-C07,Main level flooring,OPT-04-UP1
+D32-C07,Kitchen countertop,OPT-05-UP3
+D32-C07,Bath tile,OPT-06-STD
+D32-C07,Design palette,OPT-07-UP2
+D32-C08,Kitchen cabinets,OPT-01-STD
+D32-C08,Owners bath cabinets,OPT-02-STD
+D32-C08,Secondary bath cabinets,OPT-03-UP1
+D32-C08,Main level flooring,OPT-04-STD
+D32-C08,Kitchen countertop,OPT-05-STD
+D32-C08,Bath tile,OPT-06-UP2
+D32-C08,Design palette,OPT-07-UP2
+D32-C09,Kitchen cabinets,OPT-01-UP2
+D32-C09,Owners bath cabinets,OPT-02-STD
+D32-C09,Secondary bath cabinets,OPT-03-STD
+D32-C09,Main level flooring,OPT-04-UP1
+D32-C09,Kitchen countertop,OPT-05-UP3
+D32-C09,Bath tile,OPT-06-STD
+D32-C09,Design palette,OPT-07-UP1
+D32-C10,Kitchen cabinets,OPT-01-STD
+D32-C10,Owners bath cabinets,OPT-02-UP2
+D32-C10,Secondary bath cabinets,OPT-03-STD
+D32-C10,Main level flooring,OPT-04-UP1
+D32-C10,Kitchen countertop,OPT-05-UP2
+D32-C10,Bath tile,OPT-06-UP2
+D32-C10,Design palette,OPT-07-STD
+D41-C01,Kitchen cabinets,OPT-01-UP1
+D41-C01,Owners bath cabinets,OPT-02-STD
+D41-C01,Secondary bath cabinets,OPT-03-UP1
+D41-C01,Main level flooring,OPT-04-UP2
+D41-C01,Kitchen countertop,OPT-05-UP2
+D41-C01,Bath tile,OPT-06-UP2
+D41-C01,Design palette,OPT-07-UP2
+D41-C02,Kitchen cabinets,OPT-01-UP2
+D41-C02,Owners bath cabinets,OPT-02-STD
+D41-C02,Secondary bath cabinets,OPT-03-UP2
+D41-C02,Main level flooring,OPT-04-UP2
+D41-C02,Kitchen countertop,OPT-05-STD
+D41-C02,Bath tile,OPT-06-UP2
+D41-C02,Design palette,OPT-07-UP2
+D41-C03,Kitchen cabinets,OPT-01-UP2
+D41-C03,Owners bath cabinets,OPT-02-UP1
+D41-C03,Secondary bath cabinets,OPT-03-UP1
+D41-C03,Main level flooring,OPT-04-UP2
+D41-C03,Kitchen countertop,OPT-05-UP1
+D41-C03,Bath tile,OPT-06-STD
+D41-C03,Design palette,OPT-07-UP2
+D41-C04,Kitchen cabinets,OPT-01-STD
+D41-C04,Owners bath cabinets,OPT-02-UP1
+D41-C04,Secondary bath cabinets,OPT-03-STD
+D41-C04,Main level flooring,OPT-04-UP1
+D41-C04,Kitchen countertop,OPT-05-UP3
+D41-C04,Bath tile,OPT-06-STD
+D41-C04,Design palette,OPT-07-STD
+D41-C05,Kitchen cabinets,OPT-01-UP2
+D41-C05,Owners bath cabinets,OPT-02-UP1
+D41-C05,Secondary bath cabinets,OPT-03-UP2
+D41-C05,Main level flooring,OPT-04-UP2
+D41-C05,Kitchen countertop,OPT-05-STD
+D41-C05,Bath tile,OPT-06-UP2
+D41-C05,Design palette,OPT-07-UP2
+D42-C06,Kitchen cabinets,OPT-01-UP1
+D42-C06,Owners bath cabinets,OPT-02-UP2
+D42-C06,Secondary bath cabinets,OPT-03-UP2
+D42-C06,Main level flooring,OPT-04-UP1
+D42-C06,Kitchen countertop,OPT-05-UP3
+D42-C06,Bath tile,OPT-06-STD
+D42-C06,Design palette,OPT-07-STD
+D42-C07,Kitchen cabinets,OPT-01-STD
+D42-C07,Owners bath cabinets,OPT-02-UP2
+D42-C07,Secondary bath cabinets,OPT-03-UP1
+D42-C07,Main level flooring,OPT-04-STD
+D42-C07,Kitchen countertop,OPT-05-UP1
+D42-C07,Bath tile,OPT-06-UP1
+D42-C07,Design palette,OPT-07-UP2
+D42-C08,Kitchen cabinets,OPT-01-UP1
+D42-C08,Owners bath cabinets,OPT-02-UP2
+D42-C08,Secondary bath cabinets,OPT-03-UP1
+D42-C08,Main level flooring,OPT-04-UP1
+D42-C08,Kitchen countertop,OPT-05-UP1
+D42-C08,Bath tile,OPT-06-UP1
+D42-C08,Design palette,OPT-07-UP1
+D42-C09,Kitchen cabinets,OPT-01-UP1
+D42-C09,Owners bath cabinets,OPT-02-STD
+D42-C09,Secondary bath cabinets,OPT-03-UP2
+D42-C09,Main level flooring,OPT-04-UP2
+D42-C09,Kitchen countertop,OPT-05-STD
+D42-C09,Bath tile,OPT-06-STD
+D42-C09,Design palette,OPT-07-UP1
+D42-C10,Kitchen cabinets,OPT-01-UP1
+D42-C10,Owners bath cabinets,OPT-02-UP1
+D42-C10,Secondary bath cabinets,OPT-03-UP2
+D42-C10,Main level flooring,OPT-04-UP2
+D42-C10,Kitchen countertop,OPT-05-UP1
+D42-C10,Bath tile,OPT-06-UP1
+D42-C10,Design palette,OPT-07-UP2

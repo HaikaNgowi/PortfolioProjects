@@ -1,0 +1,85 @@
+// Business DAX extracted verbatim from the final Power BI model.
+// Measure formulas below are separate definitions, not one DAX query.
+
+// Measure home table: supplier_rankings
+Received Spend (3M) =
+IF(
+    HASONEVALUE(supplier_rankings[period_id])
+        && HASONEVALUE(supplier_rankings[supplier_id]),
+    DIVIDE(SELECTEDVALUE(supplier_rankings[received_spend_3m_cents]), 100)
+)
+
+// Measure home table: contract_fact
+Above Contract Dollars =
+DIVIDE(
+    CALCULATE(
+        SUM(contract_fact[ordered_variance_cents]),
+        contract_fact[status] = "matched",
+        contract_fact[ordered_variance_cents] > 0
+    ),
+    100
+)
+
+// Measure home table: receipt_fact
+Overview Received Spend (3M) =
+VAR SelectedMonth = SELECTEDVALUE(reporting_period[month_start])
+VAR FirstMonth = MINX(ALL(reporting_period), reporting_period[month_start])
+RETURN
+    IF(
+        NOT ISBLANK(SelectedMonth) && SelectedMonth >= EDATE(FirstMonth, 2),
+        VAR WindowStart = EDATE(SelectedMonth, -2)
+        VAR WindowEnd = EDATE(SelectedMonth, 1)
+        RETURN
+            DIVIDE(
+                CALCULATE(
+                    SUM(receipt_fact[spend_cents]),
+                    REMOVEFILTERS(reporting_period),
+                    receipt_fact[received_on] >= WindowStart,
+                    receipt_fact[received_on] < WindowEnd
+                ),
+                100
+            )
+    )
+
+// Measure home table: supplier_rankings
+DueLines3M =
+IF(
+    HASONEVALUE(reporting_period[month_start]),
+    CALCULATE(
+        SUM(supplier_rankings[due_3m]),
+        supplier_rankings[months_observed] = 3
+    )
+)
+
+// Measure home table: supplier_rankings
+OTIF3M =
+DIVIDE(
+    CALCULATE(
+        SUM(supplier_rankings[otif_3m]),
+        supplier_rankings[months_observed] = 3
+    ),
+    [DueLines3M]
+)
+
+// Measure home table: supplier_rankings
+AboveContract3M =
+IF(
+    HASONEVALUE(reporting_period[month_start]),
+    DIVIDE(
+        CALCULATE(
+            SUM(supplier_rankings[above_contract_3m_cents]),
+            supplier_rankings[months_observed] = 3
+        ),
+        100
+    )
+)
+
+// Calculated column in delivery_line_month
+Delivery Status =
+SWITCH(
+    TRUE(),
+    delivery_line_month[original_otif] = 1, "On time and in full",
+    NOT ISBLANK(delivery_line_month[fulfilled_on]), "Completed late",
+    delivery_line_month[qty_received] > 0, "Partial at month-end",
+    "No receipt at month-end"
+)
